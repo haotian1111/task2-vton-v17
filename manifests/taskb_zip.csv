@@ -1,0 +1,17 @@
+pair_id,person_name,cloth_name,person_path,cloth_path,cloth_type,mask_path,consistency_group,seed,output_name
+1__01,1.jpg,01.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\1.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\01.jpg,upper,,1__01,23472933,1__01.png
+10__010,10.jpg,010.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\10.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\010.jpg,upper,,10__010,703149283,10__010.png
+11__011,11.jpg,011.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\11.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\011.jpg,upper,,11__011,1127725875,11__011.png
+12__012,12.jpg,012.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\12.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\012.jpg,upper,,12__012,541401927,12__012.png
+14__013,14.jpg,013.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\14.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\013.jpg,upper,,14__013,90527173,14__013.png
+20__014,20.jpg,014.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\20.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\014.jpg,upper,,20__014,1730846554,20__014.png
+21__015,21.jpg,015.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\21.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\015.jpg,upper,,21__015,648869622,21__015.png
+23__016,23.jpg,016.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\23.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\016.jpg,upper,,23__016,1452111811,23__016.png
+24__02,24.jpg,02.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\24.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\02.jpg,upper,,24__02,1099840752,24__02.png
+26__03,26.jpg,03.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\26.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\03.jpg,upper,,26__03,907874215,26__03.png
+4__04,4.jpg,04.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\4.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\04.jpg,upper,,4__04,1739001261,4__04.png
+5__05,5.jpg,05.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\5.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\05.jpg,upper,,5__05,1048777656,5__05.png
+6__06,6.jpg,06.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\6.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\06.jpg,upper,,6__06,19512764,6__06.png
+7__07,7.jpg,07.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\7.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\07.jpg,upper,,7__07,584662534,7__07.png
+8__08,8.jpg,08.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\8.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\08.jpg,upper,,8__08,1105587745,8__08.png
+9__09,9.jpg,09.jpg,D:\project\DL\Students_test set_A and B\TaskB\character\9.jpg,D:\project\DL\Students_test set_A and B\TaskB\clothes\09.jpg,upper,,9__09,309099528,9__09.png

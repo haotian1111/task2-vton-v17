@@ -1,0 +1,35 @@
+{
+  "summary": [
+    {
+      "model": "v17_safe",
+      "count": 16,
+      "vto_score": 0.7345073097336553,
+      "garment_score": 0.7150892825110478,
+      "garment_clip": 0.7966025909431702,
+      "garment_hist": 0.6684863892932306,
+      "identity_score": 0.9256501947540035,
+      "preserve_ssim": 0.6845263129602948,
+      "upper_edit_ssim": 0.7088091622134658,
+      "full_ssim_gt": NaN,
+      "upper_ssim_gt": NaN,
+      "psnr_gt": NaN,
+      "output_gt_clip": NaN
+    },
+    {
+      "model": "v16",
+      "count": 16,
+      "vto_score": 0.7262509078732113,
+      "garment_score": 0.7127191048709269,
+      "garment_clip": 0.794732949311477,
+      "garment_hist": 0.6658361783708864,
+      "identity_score": 0.9259631532734666,
+      "preserve_ssim": 0.6883229647732034,
+      "upper_edit_ssim": 0.733934920909948,
+      "full_ssim_gt": NaN,
+      "upper_ssim_gt": NaN,
+      "psnr_gt": NaN,
+      "output_gt_clip": NaN
+    }
+  ],
+  "missing": []
+}

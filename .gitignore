@@ -1,0 +1,21 @@
+.DS_Store
+__MACOSX/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+outputs/
+external/weights/
+external/CatVTON/
+external/MV-VTON/
+external/diffusers-*.tar.gz
+Students_test set_A and B/
+clothes/
+*.pdf

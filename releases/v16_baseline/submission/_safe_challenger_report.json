@@ -1,0 +1,3783 @@
+{
+  "manifest": "D:\\project\\DL\\manifests\\taskb_zip.csv",
+  "base_dir": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission",
+  "output_dir": "D:\\project\\DL\\outputs\\bonus_safe_challenger_v16_flux_multiseed_submission",
+  "challenger_dirs": {
+    "leffa_crop": "D:\\project\\DL\\outputs\\leffa_crop_taskb",
+    "fashn_v15": "D:\\project\\DL\\outputs\\fashn_vton15_taskb",
+    "fashn_v15_t50": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50",
+    "fashn_v15_s20": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20",
+    "flux2_seed1": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full",
+    "flux2_seed2": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2"
+  },
+  "thresholds": {
+    "replace_margin": 0.07,
+    "garment_tolerance": 0.06,
+    "transfer_tolerance": 0.06,
+    "identity_tolerance": 0.08,
+    "preserve_tolerance": 0.09,
+    "print_tolerance": 0.045,
+    "unchanged_ssim_tolerance": 0.07,
+    "max_unchanged_ssim": 0.965
+  },
+  "chosen_counts": {
+    "v6_base": 14,
+    "leffa_crop": 0,
+    "fashn_v15": 0,
+    "fashn_v15_t50": 0,
+    "fashn_v15_s20": 0,
+    "flux2_seed1": 0,
+    "flux2_seed2": 2
+  },
+  "selections": [
+    {
+      "output_name": "1__01.png",
+      "pair_id": "1__01",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.1418180468465307,
+      "base_quality": {
+        "safe_total": 3.96993757932909,
+        "garment_score": 1.3159897375587648,
+        "identity_score": 1.6589245776098045,
+        "preserve_ssim": 0.6195051183624083,
+        "full_ssim": 0.6569115107917533,
+        "skin_guard": 0.3294232127719075,
+        "print_detail_score": 0.6044642337624857,
+        "transfer_gain": 0.17417169071223415,
+        "upper_edit_ssim": 0.8857747760983878
+      },
+      "candidate_scores": {
+        "v6_base": 3.96993757932909,
+        "leffa_crop": 3.380662853615915,
+        "fashn_v15": 3.7729295360823603,
+        "fashn_v15_t50": 3.785708807070407,
+        "fashn_v15_s20": 3.8673490136474338,
+        "flux2_seed1": 3.2323954733818896,
+        "flux2_seed2": 3.6305238676645595
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\1__01.png",
+          "metrics": {
+            "garment_clip": 0.541315495967865,
+            "garment_hist": 0.6944604208380494,
+            "garment_skin": 0.447409434999686,
+            "face_clip": 0.9791728854179382,
+            "face_hist": 0.9668293473276848,
+            "face_ssim": 0.7947087011395305,
+            "upper_clip": 0.9882480502128601,
+            "upper_ssim": 0.9391538125557171
+          },
+          "quality": {
+            "safe_total": 3.96993757932909,
+            "garment_score": 1.3159897375587648,
+            "identity_score": 1.6589245776098045,
+            "preserve_ssim": 0.6195051183624083,
+            "full_ssim": 0.6569115107917533,
+            "skin_guard": 0.3294232127719075,
+            "print_detail_score": 0.6044642337624857,
+            "transfer_gain": 0.17417169071223415,
+            "upper_edit_ssim": 0.8857747760983878
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\1__01.png",
+          "metrics": {
+            "garment_clip": 0.5708220601081848,
+            "garment_hist": 0.6084831420438711,
+            "garment_skin": 0.5415624566232466,
+            "face_clip": 0.9219869375228882,
+            "face_hist": 0.9212602401224659,
+            "face_ssim": 0.32736072987646486,
+            "upper_clip": 0.9257708787918091,
+            "upper_ssim": 0.3482670784728169
+          },
+          "quality": {
+            "safe_total": 3.380662853615915,
+            "garment_score": 1.3038321227589673,
+            "identity_score": 1.2303319729837565,
+            "preserve_ssim": 0.2641503715104928,
+            "full_ssim": 0.20419661212580598,
+            "skin_guard": 0.42984624401703964,
+            "print_detail_score": 0.6421784270069315,
+            "transfer_gain": 0.16201407591243666,
+            "upper_edit_ssim": 0.3314238639195836
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\1__01.png",
+          "metrics": {
+            "garment_clip": 0.4598492980003357,
+            "garment_hist": 0.6231500397921361,
+            "garment_skin": 0.35338020882439064,
+            "face_clip": 0.9861506819725037,
+            "face_hist": 0.9579375532384552,
+            "face_ssim": 0.9368638079247829,
+            "upper_clip": 0.9906636476516724,
+            "upper_ssim": 0.989079053486694
+          },
+          "quality": {
+            "safe_total": 3.7729295360823603,
+            "garment_score": 1.134439919589777,
+            "identity_score": 1.7703346347430624,
+            "preserve_ssim": 0.5891150586984865,
+            "full_ssim": 0.6805890299129532,
+            "skin_guard": 0.23298757407092213,
+            "print_detail_score": 0.6710733164907144,
+            "transfer_gain": -0.007378127256753686,
+            "upper_edit_ssim": 0.9698410907123666
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit",
+            "near_unchanged_upper_body",
+            "skin_artifact_guard"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\1__01.png",
+          "metrics": {
+            "garment_clip": 0.4655821621417999,
+            "garment_hist": 0.6202366552035509,
+            "garment_skin": 0.35441858988602615,
+            "face_clip": 0.9879745841026306,
+            "face_hist": 0.964432159184109,
+            "face_ssim": 0.9389482139963734,
+            "upper_clip": 0.9914984703063965,
+            "upper_ssim": 0.9893056847771357
+          },
+          "quality": {
+            "safe_total": 3.785708807070407,
+            "garment_score": 1.1343071279951455,
+            "identity_score": 1.7762883280404271,
+            "preserve_ssim": 0.5906532374970347,
+            "full_ssim": 0.6828368644403419,
+            "skin_guard": 0.23221872950472236,
+            "print_detail_score": 0.6884710157992029,
+            "transfer_gain": -0.007510918851385107,
+            "upper_edit_ssim": 0.9699197051456284
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit",
+            "near_unchanged_upper_body",
+            "skin_artifact_guard"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\1__01.png",
+          "metrics": {
+            "garment_clip": 0.47660934925079346,
+            "garment_hist": 0.6344398216725586,
+            "garment_skin": 0.37709427014704966,
+            "face_clip": 0.9884913563728333,
+            "face_hist": 0.9479950174031413,
+            "face_ssim": 0.9759413455660148,
+            "upper_clip": 0.9906414151191711,
+            "upper_ssim": 0.9857812452310926
+          },
+          "quality": {
+            "safe_total": 3.8673490136474338,
+            "garment_score": 1.1713482461504192,
+            "identity_score": 1.7968260259602238,
+            "preserve_ssim": 0.5953228171165815,
+            "full_ssim": 0.6900173359921926,
+            "skin_guard": 0.24694945542188668,
+            "print_detail_score": 0.6761971078506355,
+            "transfer_gain": 0.02953019930388856,
+            "upper_edit_ssim": 0.9667795475207858
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit",
+            "near_unchanged_upper_body",
+            "skin_artifact_guard"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\1__01.png",
+          "metrics": {
+            "garment_clip": 0.4646014869213104,
+            "garment_hist": 0.6001674356511685,
+            "garment_skin": 0.37229695255374134,
+            "face_clip": 0.972764253616333,
+            "face_hist": 0.9198099788355328,
+            "face_ssim": 0.4069832866418329,
+            "upper_clip": 0.9410337805747986,
+            "upper_ssim": 0.10937714223954789
+          },
+          "quality": {
+            "safe_total": 3.2323954733818896,
+            "garment_score": 1.1252474884001156,
+            "identity_score": 1.3115181498728692,
+            "preserve_ssim": 0.41690607321685813,
+            "full_ssim": 0.22872029291666934,
+            "skin_guard": 0.2961139363459965,
+            "print_detail_score": 0.7263145785074098,
+            "transfer_gain": -0.016570558446415085,
+            "upper_edit_ssim": 0.13100365284494542
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\1__01.png",
+          "metrics": {
+            "garment_clip": 0.5149394273757935,
+            "garment_hist": 0.6496100564115659,
+            "garment_skin": 0.4252145659633229,
+            "face_clip": 0.9786967635154724,
+            "face_hist": 0.9303019855333176,
+            "face_ssim": 0.6270420313948498,
+            "upper_clip": 0.9805516600608826,
+            "upper_ssim": 0.42220366839430656
+          },
+          "quality": {
+            "safe_total": 3.6305238676645595,
+            "garment_score": 1.239457757475532,
+            "identity_score": 1.5030190782260227,
+            "preserve_ssim": 0.4830893571617694,
+            "full_ssim": 0.44609216789685247,
+            "skin_guard": 0.3049472176627261,
+            "print_detail_score": 0.6563960878068971,
+            "transfer_gain": 0.09763971062900145,
+            "upper_edit_ssim": 0.42967135445017696
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop",
+            "skin_artifact_guard"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "10__010.png",
+      "pair_id": "10__010",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.0000966192823677,
+      "base_quality": {
+        "safe_total": 3.785496712114748,
+        "garment_score": 1.0600128232457027,
+        "identity_score": 1.646929965458594,
+        "preserve_ssim": 0.6971009965875322,
+        "full_ssim": 0.7464304748076009,
+        "skin_guard": 0.8113127688985935,
+        "print_detail_score": 0.7664507735022612,
+        "transfer_gain": 0.05991620396333497,
+        "upper_edit_ssim": 0.9505066432829039
+      },
+      "candidate_scores": {
+        "v6_base": 3.785496712114748,
+        "leffa_crop": 3.4338926457011003,
+        "fashn_v15": 2.9776044207591377,
+        "fashn_v15_t50": 2.970353866431011,
+        "fashn_v15_s20": 3.1016039137645075,
+        "flux2_seed1": 3.667868146717199,
+        "flux2_seed2": 3.598935162384084
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\10__010.png",
+          "metrics": {
+            "garment_clip": 0.4012816846370697,
+            "garment_hist": 0.5702730676957287,
+            "garment_skin": 0.3629330332340974,
+            "face_clip": 0.9722434878349304,
+            "face_hist": 0.9726695599024755,
+            "face_ssim": 0.7778656222419101,
+            "upper_clip": 0.9899808168411255,
+            "upper_ssim": 0.961199715321035
+          },
+          "quality": {
+            "safe_total": 3.785496712114748,
+            "garment_score": 1.0600128232457027,
+            "identity_score": 1.646929965458594,
+            "preserve_ssim": 0.6971009965875322,
+            "full_ssim": 0.7464304748076009,
+            "skin_guard": 0.8113127688985935,
+            "print_detail_score": 0.7664507735022612,
+            "transfer_gain": 0.05991620396333497,
+            "upper_edit_ssim": 0.9505066432829039
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\10__010.png",
+          "metrics": {
+            "garment_clip": 0.4206926226615906,
+            "garment_hist": 0.5963968740355091,
+            "garment_skin": 0.3204688736716763,
+            "face_clip": 0.9329344034194946,
+            "face_hist": 0.9515002932852874,
+            "face_ssim": 0.5164313816856764,
+            "upper_clip": 0.9645187258720398,
+            "upper_ssim": 0.3928018902831968
+          },
+          "quality": {
+            "safe_total": 3.4338926457011003,
+            "garment_score": 1.0646652657574536,
+            "identity_score": 1.4092543328557057,
+            "preserve_ssim": 0.5562765233307538,
+            "full_ssim": 0.46581471207901853,
+            "skin_guard": 0.494035959456103,
+            "print_detail_score": 0.8190041870110678,
+            "transfer_gain": 0.06456864647508587,
+            "upper_edit_ssim": 0.4099553350725806
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\10__010.png",
+          "metrics": {
+            "garment_clip": 0.41660255193710327,
+            "garment_hist": 0.5895954455654234,
+            "garment_skin": 0.32040476921307925,
+            "face_clip": 0.9329735040664673,
+            "face_hist": 0.775539471504228,
+            "face_ssim": 0.24144797418629596,
+            "upper_clip": 0.9806357622146606,
+            "upper_ssim": 0.7830054548860526
+          },
+          "quality": {
+            "safe_total": 2.9776044207591377,
+            "garment_score": 1.0554995878066167,
+            "identity_score": 1.0957242923392345,
+            "preserve_ssim": 0.16420074218351133,
+            "full_ssim": 0.3700259126058137,
+            "skin_guard": 0.6677216799955826,
+            "print_detail_score": 0.7934160461040982,
+            "transfer_gain": 0.055402968524248974,
+            "upper_edit_ssim": 0.7665115387706135
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\10__010.png",
+          "metrics": {
+            "garment_clip": 0.4064256250858307,
+            "garment_hist": 0.5829325552757915,
+            "garment_skin": 0.31209618554073626,
+            "face_clip": 0.9341276288032532,
+            "face_hist": 0.7788290588936835,
+            "face_ssim": 0.24300115732560612,
+            "upper_clip": 0.9841238856315613,
+            "upper_ssim": 0.7933969884646579
+          },
+          "quality": {
+            "safe_total": 2.970353866431011,
+            "garment_score": 1.0378681999932553,
+            "identity_score": 1.099819974019299,
+            "preserve_ssim": 0.18483621056464328,
+            "full_ssim": 0.3910924056268037,
+            "skin_guard": 0.6831900677311944,
+            "print_detail_score": 0.8041383984876904,
+            "transfer_gain": 0.0377715807108876,
+            "upper_edit_ssim": 0.77574678922134
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\10__010.png",
+          "metrics": {
+            "garment_clip": 0.39461034536361694,
+            "garment_hist": 0.5850859454872357,
+            "garment_skin": 0.35356877883529847,
+            "face_clip": 0.9438661336898804,
+            "face_hist": 0.793733534880281,
+            "face_ssim": 0.2988293285720783,
+            "upper_clip": 0.9773746728897095,
+            "upper_ssim": 0.8435686765949983
+          },
+          "quality": {
+            "safe_total": 3.1016039137645075,
+            "garment_score": 1.06661526230788,
+            "identity_score": 1.1542516817267232,
+            "preserve_ssim": 0.19303542787287015,
+            "full_ssim": 0.40317982243214684,
+            "skin_guard": 0.7763636692472465,
+            "print_detail_score": 0.8271446483539271,
+            "transfer_gain": 0.06651864302551225,
+            "upper_edit_ssim": 0.8169864583745738
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\10__010.png",
+          "metrics": {
+            "garment_clip": 0.4074862003326416,
+            "garment_hist": 0.573452417638195,
+            "garment_skin": 0.31573855749560137,
+            "face_clip": 0.9527465105056763,
+            "face_hist": 0.9662651076055436,
+            "face_ssim": 0.719728381433535,
+            "upper_clip": 0.9821507334709167,
+            "upper_ssim": 0.7630201942114819
+          },
+          "quality": {
+            "safe_total": 3.667868146717199,
+            "garment_score": 1.030596057656772,
+            "identity_score": 1.5894826141757634,
+            "preserve_ssim": 0.7158674721258647,
+            "full_ssim": 0.7687823831100316,
+            "skin_guard": 0.7367192899267346,
+            "print_detail_score": 0.7406980317275851,
+            "transfer_gain": 0.030499438374404386,
+            "upper_edit_ssim": 0.7843575323370852
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\10__010.png",
+          "metrics": {
+            "garment_clip": 0.4034653902053833,
+            "garment_hist": 0.5745451822450911,
+            "garment_skin": 0.3254219268881679,
+            "face_clip": 0.961740255355835,
+            "face_hist": 0.9598830142936678,
+            "face_ssim": 0.6389061563086788,
+            "upper_clip": 0.9692380428314209,
+            "upper_ssim": 0.5363944665521172
+          },
+          "quality": {
+            "safe_total": 3.598935162384084,
+            "garment_score": 1.0374523017178796,
+            "identity_score": 1.521430268081495,
+            "preserve_ssim": 0.6981999111524304,
+            "full_ssim": 0.6813304483525688,
+            "skin_guard": 0.7503236593345057,
+            "print_detail_score": 0.7387094118179185,
+            "transfer_gain": 0.037355682435511905,
+            "upper_edit_ssim": 0.5606802081902258
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "11__011.png",
+      "pair_id": "11__011",
+      "chosen_model": "flux2_seed2",
+      "original_garment_score": 1.0988043281532842,
+      "base_quality": {
+        "safe_total": 4.329821639117528,
+        "garment_score": 1.5358972636322,
+        "identity_score": 1.5676814271222925,
+        "preserve_ssim": 0.5357045465562078,
+        "full_ssim": 0.4847643816177807,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.5747941284085596,
+        "transfer_gain": 0.4370929354789157,
+        "upper_edit_ssim": 0.595876287162335
+      },
+      "candidate_scores": {
+        "v6_base": 4.329821639117528,
+        "leffa_crop": 4.169190434702693,
+        "fashn_v15": 4.38047142600272,
+        "fashn_v15_t50": 4.3730688391331975,
+        "fashn_v15_s20": 4.380718529203002,
+        "flux2_seed1": 4.333122481836851,
+        "flux2_seed2": 4.441144335897378
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\11__011.png",
+          "metrics": {
+            "garment_clip": 0.3854600489139557,
+            "garment_hist": 0.7190127400592727,
+            "garment_skin": 0.7877323066685565,
+            "face_clip": 0.909474790096283,
+            "face_hist": 0.9377714908590203,
+            "face_ssim": 0.767584506317069,
+            "upper_clip": 0.8249853253364563,
+            "upper_ssim": 0.6751793007179752
+          },
+          "quality": {
+            "safe_total": 4.329821639117528,
+            "garment_score": 1.5358972636322,
+            "identity_score": 1.5676814271222925,
+            "preserve_ssim": 0.5357045465562078,
+            "full_ssim": 0.4847643816177807,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5747941284085596,
+            "transfer_gain": 0.4370929354789157,
+            "upper_edit_ssim": 0.595876287162335
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\11__011.png",
+          "metrics": {
+            "garment_clip": 0.4200380742549896,
+            "garment_hist": 0.707053246547188,
+            "garment_skin": 0.7082496349892963,
+            "face_clip": 0.9154444932937622,
+            "face_hist": 0.9440343293942134,
+            "face_ssim": 0.6060830238140351,
+            "upper_clip": 0.9071445465087891,
+            "upper_ssim": 0.5472689344030729
+          },
+          "quality": {
+            "safe_total": 4.169190434702693,
+            "garment_score": 1.476961027145875,
+            "identity_score": 1.460147557507932,
+            "preserve_ssim": 0.5494702321621378,
+            "full_ssim": 0.41578320621009013,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6841157829553877,
+            "transfer_gain": 0.37815669899259086,
+            "upper_edit_ssim": 0.49918326057699586
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\11__011.png",
+          "metrics": {
+            "garment_clip": 0.45090246200561523,
+            "garment_hist": 0.7331466174642799,
+            "garment_skin": 0.7928441826656559,
+            "face_clip": 0.9236719608306885,
+            "face_hist": 0.8965913840006938,
+            "face_ssim": 0.7467631698019118,
+            "upper_clip": 0.8391245007514954,
+            "upper_ssim": 0.6636133946643229
+          },
+          "quality": {
+            "safe_total": 4.38047142600272,
+            "garment_score": 1.581455401012196,
+            "identity_score": 1.5354622854414168,
+            "preserve_ssim": 0.5204556196234298,
+            "full_ssim": 0.4728560955958208,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6106246807790273,
+            "transfer_gain": 0.48265107285891173,
+            "upper_edit_ssim": 0.5905928634440287
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\11__011.png",
+          "metrics": {
+            "garment_clip": 0.45066580176353455,
+            "garment_hist": 0.7308266078620488,
+            "garment_skin": 0.7886258144435963,
+            "face_clip": 0.9263129234313965,
+            "face_hist": 0.9067773331451808,
+            "face_ssim": 0.7467642022914891,
+            "upper_clip": 0.8389302492141724,
+            "upper_ssim": 0.6672397194276443
+          },
+          "quality": {
+            "safe_total": 4.3730688391331975,
+            "garment_score": 1.5756449501863647,
+            "identity_score": 1.5418188219352942,
+            "preserve_ssim": 0.5137030962054477,
+            "full_ssim": 0.47211613036362005,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6078240295131644,
+            "transfer_gain": 0.47684062203308053,
+            "upper_edit_ssim": 0.5938712841114815
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\11__011.png",
+          "metrics": {
+            "garment_clip": 0.45870885252952576,
+            "garment_hist": 0.7355086125262429,
+            "garment_skin": 0.7908376516739699,
+            "face_clip": 0.9121775031089783,
+            "face_hist": 0.9065250630393528,
+            "face_ssim": 0.7587164657185824,
+            "upper_clip": 0.8632972240447998,
+            "upper_ssim": 0.6735070007169122
+          },
+          "quality": {
+            "safe_total": 4.380718529203002,
+            "garment_score": 1.585671253546155,
+            "identity_score": 1.5518746529881635,
+            "preserve_ssim": 0.47419547740506485,
+            "full_ssim": 0.4623245998184998,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.603958980069722,
+            "transfer_gain": 0.4868669253928708,
+            "upper_edit_ssim": 0.5989914540289342
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\11__011.png",
+          "metrics": {
+            "garment_clip": 0.47805267572402954,
+            "garment_hist": 0.6816888748871175,
+            "garment_skin": 0.7397716582582106,
+            "face_clip": 0.9421353936195374,
+            "face_hist": 0.9252037200420331,
+            "face_ssim": 0.8149420371096837,
+            "upper_clip": 0.8413978815078735,
+            "upper_ssim": 0.33408726157038793
+          },
+          "quality": {
+            "safe_total": 4.333122481836851,
+            "garment_score": 1.495907576359099,
+            "identity_score": 1.6117358700983013,
+            "preserve_ssim": 0.5830524334751473,
+            "full_ssim": 0.37799858529799557,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6308595144178464,
+            "transfer_gain": 0.3971032482058148,
+            "upper_edit_ssim": 0.3165394406611668
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\11__011.png",
+          "metrics": {
+            "garment_clip": 0.4697762131690979,
+            "garment_hist": 0.668232399052742,
+            "garment_skin": 0.7497039974018042,
+            "face_clip": 0.9320864677429199,
+            "face_hist": 0.9149635218944199,
+            "face_ssim": 0.8213162764143332,
+            "upper_clip": 0.8557277917861938,
+            "upper_ssim": 0.6879533215548908
+          },
+          "quality": {
+            "safe_total": 4.441144335897378,
+            "garment_score": 1.4852441222770087,
+            "identity_score": 1.6110544568535123,
+            "preserve_ssim": 0.804284246891165,
+            "full_ssim": 0.6861315488520067,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6329521851695257,
+            "transfer_gain": 0.38643979412372453,
+            "upper_edit_ssim": 0.6436960005283254
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        }
+      }
+    },
+    {
+      "output_name": "12__012.png",
+      "pair_id": "12__012",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.209982014935254,
+      "base_quality": {
+        "safe_total": 4.4770994020497765,
+        "garment_score": 1.472878418326385,
+        "identity_score": 1.7625646803281867,
+        "preserve_ssim": 0.6539696057654187,
+        "full_ssim": 0.5357291533618743,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.7106103421505545,
+        "transfer_gain": 0.26289640339113096,
+        "upper_edit_ssim": 0.6118554196196633
+      },
+      "candidate_scores": {
+        "v6_base": 4.4770994020497765,
+        "leffa_crop": 3.948411996334773,
+        "fashn_v15": 4.061549150825176,
+        "fashn_v15_t50": 4.03395697759517,
+        "fashn_v15_s20": 4.1736849494921255,
+        "flux2_seed1": 4.149869768385921,
+        "flux2_seed2": 4.091072237357488
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\12__012.png",
+          "metrics": {
+            "garment_clip": 0.5914354920387268,
+            "garment_hist": 0.6230424964639953,
+            "garment_skin": 0.7346099672006657,
+            "face_clip": 0.9948555827140808,
+            "face_hist": 0.9357958058843842,
+            "face_ssim": 0.9566434810957257,
+            "upper_clip": 0.9205276370048523,
+            "upper_ssim": 0.6812253788161234
+          },
+          "quality": {
+            "safe_total": 4.4770994020497765,
+            "garment_score": 1.472878418326385,
+            "identity_score": 1.7625646803281867,
+            "preserve_ssim": 0.6539696057654187,
+            "full_ssim": 0.5357291533618743,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7106103421505545,
+            "transfer_gain": 0.26289640339113096,
+            "upper_edit_ssim": 0.6118554196196633
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\12__012.png",
+          "metrics": {
+            "garment_clip": 0.6096581220626831,
+            "garment_hist": 0.5847708412081454,
+            "garment_skin": 0.6675276632341396,
+            "face_clip": 0.9712666273117065,
+            "face_hist": 0.9294249477871214,
+            "face_ssim": 0.5991913477380186,
+            "upper_clip": 0.8950507044792175,
+            "upper_ssim": 0.43097875187385654
+          },
+          "quality": {
+            "safe_total": 3.948411996334773,
+            "garment_score": 1.387756921579638,
+            "identity_score": 1.4609269285626871,
+            "preserve_ssim": 0.3980896452011565,
+            "full_ssim": 0.3299372678449189,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7773628121034302,
+            "transfer_gain": 0.1777749066443839,
+            "upper_edit_ssim": 0.39094970964961984
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\12__012.png",
+          "metrics": {
+            "garment_clip": 0.6009810566902161,
+            "garment_hist": 0.5884063479815691,
+            "garment_skin": 0.44953276045032126,
+            "face_clip": 0.9931640028953552,
+            "face_hist": 0.9533588812545294,
+            "face_ssim": 0.9241278028842269,
+            "upper_clip": 0.9164104461669922,
+            "upper_ssim": 0.607867966128799
+          },
+          "quality": {
+            "safe_total": 4.061549150825176,
+            "garment_score": 1.2247889757935533,
+            "identity_score": 1.7448809170993778,
+            "preserve_ssim": 0.6323049783498719,
+            "full_ssim": 0.49930498575241566,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7728041713644827,
+            "transfer_gain": 0.014806960858299245,
+            "upper_edit_ssim": 0.5535486142595283
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\12__012.png",
+          "metrics": {
+            "garment_clip": 0.5860241055488586,
+            "garment_hist": 0.5855022656301228,
+            "garment_skin": 0.43963117080189357,
+            "face_clip": 0.9934293031692505,
+            "face_hist": 0.9557300508871248,
+            "face_ssim": 0.9226450230063855,
+            "upper_clip": 0.9203627109527588,
+            "upper_ssim": 0.6030090642618104
+          },
+          "quality": {
+            "safe_total": 4.03395697759517,
+            "garment_score": 1.2081855125140988,
+            "identity_score": 1.7458688795343542,
+            "preserve_ssim": 0.6392983753264518,
+            "full_ssim": 0.5004772342312589,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7620856141533612,
+            "transfer_gain": -0.001796502421155255,
+            "upper_edit_ssim": 0.5485255260888823
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\12__012.png",
+          "metrics": {
+            "garment_clip": 0.6136850714683533,
+            "garment_hist": 0.6031127124815557,
+            "garment_skin": 0.4822651867224069,
+            "face_clip": 0.9951830506324768,
+            "face_hist": 0.9528192178893717,
+            "face_ssim": 0.9603136610677425,
+            "upper_clip": 0.9149597883224487,
+            "upper_ssim": 0.673277905965493
+          },
+          "quality": {
+            "safe_total": 4.1736849494921255,
+            "garment_score": 1.270596902358858,
+            "identity_score": 1.7738483715475815,
+            "preserve_ssim": 0.6711015982339906,
+            "full_ssim": 0.5511619982223994,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7393624573075332,
+            "transfer_gain": 0.06061488742360388,
+            "upper_edit_ssim": 0.6110662673045885
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\12__012.png",
+          "metrics": {
+            "garment_clip": 0.42870858311653137,
+            "garment_hist": 0.5830484221919311,
+            "garment_skin": 0.570020347060897,
+            "face_clip": 0.9823083877563477,
+            "face_hist": 0.9435708888144543,
+            "face_ssim": 0.812748402462588,
+            "upper_clip": 0.9687771201133728,
+            "upper_ssim": 0.8000567198330445
+          },
+          "quality": {
+            "safe_total": 4.149869768385921,
+            "garment_score": 1.2403519579534095,
+            "identity_score": 1.6576106511675994,
+            "preserve_ssim": 0.8012726578800184,
+            "full_ssim": 0.7697127885092783,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8925737542310368,
+            "transfer_gain": 0.030369943018155432,
+            "upper_edit_ssim": 0.7471761715096715
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "insufficient_visible_edit"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\12__012.png",
+          "metrics": {
+            "garment_clip": 0.45776060223579407,
+            "garment_hist": 0.6250399593451023,
+            "garment_skin": 0.5523583369329315,
+            "face_clip": 0.970408022403717,
+            "face_hist": 0.9298324674200831,
+            "face_ssim": 0.750418464148688,
+            "upper_clip": 0.9281219840049744,
+            "upper_ssim": 0.6337936701860517
+          },
+          "quality": {
+            "safe_total": 4.091072237357488,
+            "garment_score": 1.2849169488736287,
+            "identity_score": 1.5884894319221061,
+            "preserve_ssim": 0.7384481177941615,
+            "full_ssim": 0.6187940437317451,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8309302217154334,
+            "transfer_gain": 0.07493493393837469,
+            "upper_edit_ssim": 0.5784596658269665
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "14__013.png",
+      "pair_id": "14__013",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.2065315292992247,
+      "base_quality": {
+        "safe_total": 3.9367156520822832,
+        "garment_score": 1.2057497490024576,
+        "identity_score": 1.6605230832198,
+        "preserve_ssim": 0.7578622981859979,
+        "full_ssim": 0.7776987284517053,
+        "skin_guard": 0.7053997087514964,
+        "print_detail_score": 0.6696551683822198,
+        "transfer_gain": -0.0007817802967671206,
+        "upper_edit_ssim": 0.9504838684468093
+      },
+      "candidate_scores": {
+        "v6_base": 3.9367156520822832,
+        "leffa_crop": 2.9844397562882157,
+        "fashn_v15": 3.8106338469551777,
+        "fashn_v15_t50": 4.021000678696396,
+        "fashn_v15_s20": 3.7139417339234337,
+        "flux2_seed1": 3.9679039969321894,
+        "flux2_seed2": 3.9440433098523835
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\14__013.png",
+          "metrics": {
+            "garment_clip": 0.4297049045562744,
+            "garment_hist": 0.6591311675346299,
+            "garment_skin": 0.4117646705224733,
+            "face_clip": 0.9821300506591797,
+            "face_hist": 0.9668888548981092,
+            "face_ssim": 0.793289191910962,
+            "upper_clip": 0.997319221496582,
+            "upper_ssim": 0.989440782749932
+          },
+          "quality": {
+            "safe_total": 3.9367156520822832,
+            "garment_score": 1.2057497490024576,
+            "identity_score": 1.6605230832198,
+            "preserve_ssim": 0.7578622981859979,
+            "full_ssim": 0.7776987284517053,
+            "skin_guard": 0.7053997087514964,
+            "print_detail_score": 0.6696551683822198,
+            "transfer_gain": -0.0007817802967671206,
+            "upper_edit_ssim": 0.9504838684468093
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\14__013.png",
+          "metrics": {
+            "garment_clip": 0.44659385085105896,
+            "garment_hist": 0.6084290426314111,
+            "garment_skin": 0.34004148638370557,
+            "face_clip": 0.7408127188682556,
+            "face_hist": 0.8515418015543509,
+            "face_ssim": 0.2165503690535865,
+            "upper_clip": 0.7685422897338867,
+            "upper_ssim": 0.5100451168944591
+          },
+          "quality": {
+            "safe_total": 2.9844397562882157,
+            "garment_score": 1.102940602022755,
+            "identity_score": 1.0175405597050164,
+            "preserve_ssim": 0.6113251917316332,
+            "full_ssim": 0.5248512723480151,
+            "skin_guard": 0.4318297941368035,
+            "print_detail_score": 0.5956107323259396,
+            "transfer_gain": -0.10359092727646968,
+            "upper_edit_ssim": 0.4601709220546611
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop",
+            "print_detail_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\14__013.png",
+          "metrics": {
+            "garment_clip": 0.4228273630142212,
+            "garment_hist": 0.613667049182036,
+            "garment_skin": 0.425924037160639,
+            "face_clip": 0.983941912651062,
+            "face_hist": 0.915651018836715,
+            "face_ssim": 0.7320625242469538,
+            "upper_clip": 0.9942759871482849,
+            "upper_ssim": 0.9843514839739814
+          },
+          "quality": {
+            "safe_total": 3.8106338469551777,
+            "garment_score": 1.1636077271764074,
+            "identity_score": 1.583295850982732,
+            "preserve_ssim": 0.7501739701332282,
+            "full_ssim": 0.7986523499379816,
+            "skin_guard": 0.783360377571826,
+            "print_detail_score": 0.6743582325658546,
+            "transfer_gain": -0.04292380212281732,
+            "upper_edit_ssim": 0.9703858344773381
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "near_unchanged_upper_body"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\14__013.png",
+          "metrics": {
+            "garment_clip": 0.3975311815738678,
+            "garment_hist": 0.646140254929098,
+            "garment_skin": 0.42470447857452337,
+            "face_clip": 0.987338662147522,
+            "face_hist": 0.9567394915451329,
+            "face_ssim": 0.8396907797047997,
+            "upper_clip": 0.9928279519081116,
+            "upper_ssim": 0.9844720276533342
+          },
+          "quality": {
+            "safe_total": 4.021000678696396,
+            "garment_score": 1.1882951119824474,
+            "identity_score": 1.692726533139542,
+            "preserve_ssim": 0.8571547116591659,
+            "full_ssim": 0.9039378778792319,
+            "skin_guard": 0.7807753368370397,
+            "print_detail_score": 0.7026844087393135,
+            "transfer_gain": -0.018236417316777276,
+            "upper_edit_ssim": 0.9740163283311534
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "near_unchanged_upper_body"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\14__013.png",
+          "metrics": {
+            "garment_clip": 0.40798240900039673,
+            "garment_hist": 0.6130575333072337,
+            "garment_skin": 0.4251295088742324,
+            "face_clip": 0.9863630533218384,
+            "face_hist": 0.9114515536863222,
+            "face_ssim": 0.7253539904456839,
+            "upper_clip": 0.9947620630264282,
+            "upper_ssim": 0.983810492805522
+          },
+          "quality": {
+            "safe_total": 3.7139417339234337,
+            "garment_score": 1.15640338189379,
+            "identity_score": 1.5764428754858617,
+            "preserve_ssim": 0.5759433201493066,
+            "full_ssim": 0.6842005495436108,
+            "skin_guard": 0.7876258236630095,
+            "print_detail_score": 0.6856181542217962,
+            "transfer_gain": -0.0501281474054347,
+            "upper_edit_ssim": 0.9642262363437666
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\14__013.png",
+          "metrics": {
+            "garment_clip": 0.44052863121032715,
+            "garment_hist": 0.6889038121886,
+            "garment_skin": 0.4196091560676549,
+            "face_clip": 0.9877216219902039,
+            "face_hist": 0.9285645282842596,
+            "face_ssim": 0.8299059733911313,
+            "upper_clip": 0.9686601161956787,
+            "upper_ssim": 0.5632839006296728
+          },
+          "quality": {
+            "safe_total": 3.9679039969321894,
+            "garment_score": 1.248712512942332,
+            "identity_score": 1.6646837791054447,
+            "preserve_ssim": 0.7099533494363794,
+            "full_ssim": 0.6966006962921318,
+            "skin_guard": 0.6666977483957452,
+            "print_detail_score": 0.651189007034582,
+            "transfer_gain": 0.042180983643107295,
+            "upper_edit_ssim": 0.5790360282513474
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\14__013.png",
+          "metrics": {
+            "garment_clip": 0.43149253726005554,
+            "garment_hist": 0.6759162176646057,
+            "garment_skin": 0.42515785934662187,
+            "face_clip": 0.9910430908203125,
+            "face_hist": 0.9758607525620084,
+            "face_ssim": 0.7999095439260103,
+            "upper_clip": 0.9777241945266724,
+            "upper_ssim": 0.411464473701792
+          },
+          "quality": {
+            "safe_total": 3.9440433098523835,
+            "garment_score": 1.2349732488450549,
+            "identity_score": 1.6695088152013413,
+            "preserve_ssim": 0.7111971431752174,
+            "full_ssim": 0.6120975366686557,
+            "skin_guard": 0.785026707220269,
+            "print_detail_score": 0.599090018308206,
+            "transfer_gain": 0.02844171954583019,
+            "upper_edit_ssim": 0.40008452550217766
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "20__014.png",
+      "pair_id": "20__014",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.086401837385761,
+      "base_quality": {
+        "safe_total": 4.3181072701063945,
+        "garment_score": 1.4189932366809108,
+        "identity_score": 1.6254335037352938,
+        "preserve_ssim": 0.7493045213781656,
+        "full_ssim": 0.6429704589780538,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.6209710012914358,
+        "transfer_gain": 0.3325913992951499,
+        "upper_edit_ssim": 0.7330336968468901
+      },
+      "candidate_scores": {
+        "v6_base": 4.3181072701063945,
+        "leffa_crop": 3.708552306913471,
+        "fashn_v15": 4.290550538552168,
+        "fashn_v15_t50": 4.237356004595534,
+        "fashn_v15_s20": 4.334947354471998,
+        "flux2_seed1": 4.24966680615941,
+        "flux2_seed2": 4.368266420513355
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\20__014.png",
+          "metrics": {
+            "garment_clip": 0.6455756425857544,
+            "garment_hist": 0.5892347660366247,
+            "garment_skin": 0.6834729826750956,
+            "face_clip": 0.9530383944511414,
+            "face_hist": 0.9254663767973229,
+            "face_ssim": 0.7964050597293293,
+            "upper_clip": 0.966957151889801,
+            "upper_ssim": 0.8293230957139414
+          },
+          "quality": {
+            "safe_total": 4.3181072701063945,
+            "garment_score": 1.4189932366809108,
+            "identity_score": 1.6254335037352938,
+            "preserve_ssim": 0.7493045213781656,
+            "full_ssim": 0.6429704589780538,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6209710012914358,
+            "transfer_gain": 0.3325913992951499,
+            "upper_edit_ssim": 0.7330336968468901
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\20__014.png",
+          "metrics": {
+            "garment_clip": 0.6991212368011475,
+            "garment_hist": 0.6266110768243293,
+            "garment_skin": 0.6304489972013803,
+            "face_clip": 0.8429189920425415,
+            "face_hist": 0.8354960891870623,
+            "face_ssim": 0.2094621346267873,
+            "upper_clip": 0.9046926498413086,
+            "upper_ssim": 0.19183472038483848
+          },
+          "quality": {
+            "safe_total": 3.708552306913471,
+            "garment_score": 1.4417574271282563,
+            "identity_score": 1.0609067843353384,
+            "preserve_ssim": 0.4066158920734612,
+            "full_ssim": 0.2505143392227172,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8140096646899537,
+            "transfer_gain": 0.35535558974249537,
+            "upper_edit_ssim": 0.1808887455402838
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\20__014.png",
+          "metrics": {
+            "garment_clip": 0.6930267810821533,
+            "garment_hist": 0.5993393200930182,
+            "garment_skin": 0.6589036812529123,
+            "face_clip": 0.9616334438323975,
+            "face_hist": 0.9327837128823384,
+            "face_ssim": 0.7890776593782953,
+            "upper_clip": 0.9693261981010437,
+            "upper_ssim": 0.8351679051453866
+          },
+          "quality": {
+            "safe_total": 4.290550538552168,
+            "garment_score": 1.4306617254748657,
+            "identity_score": 1.6266484423578504,
+            "preserve_ssim": 0.6919064566784153,
+            "full_ssim": 0.6248772160558078,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5608828046464069,
+            "transfer_gain": 0.3442598880891048,
+            "upper_edit_ssim": 0.7374875495483774
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\20__014.png",
+          "metrics": {
+            "garment_clip": 0.6829156279563904,
+            "garment_hist": 0.5999822651435167,
+            "garment_skin": 0.6529985862272145,
+            "face_clip": 0.9601761698722839,
+            "face_hist": 0.9272862688806018,
+            "face_ssim": 0.7344784047371876,
+            "upper_clip": 0.9696903824806213,
+            "upper_ssim": 0.8368765207818774
+          },
+          "quality": {
+            "safe_total": 4.237356004595534,
+            "garment_score": 1.4228956825108354,
+            "identity_score": 1.5795810991318904,
+            "preserve_ssim": 0.6975128641400227,
+            "full_ssim": 0.6293855605564924,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5649613537883875,
+            "transfer_gain": 0.3364938451250745,
+            "upper_edit_ssim": 0.7391389290193296
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\20__014.png",
+          "metrics": {
+            "garment_clip": 0.7067923545837402,
+            "garment_hist": 0.5954213484827094,
+            "garment_skin": 0.6632237675712948,
+            "face_clip": 0.962443470954895,
+            "face_hist": 0.9305584780139883,
+            "face_ssim": 0.8500878630999993,
+            "upper_clip": 0.9704397916793823,
+            "upper_ssim": 0.8305679393911233
+          },
+          "quality": {
+            "safe_total": 4.334947354471998,
+            "garment_score": 1.4350982508429477,
+            "identity_score": 1.6746984530100382,
+            "preserve_ssim": 0.6799524042408666,
+            "full_ssim": 0.613828608901468,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5543998909002399,
+            "transfer_gain": 0.3486964134571868,
+            "upper_edit_ssim": 0.7326827731195609
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\20__014.png",
+          "metrics": {
+            "garment_clip": 0.649375855922699,
+            "garment_hist": 0.6184518213962182,
+            "garment_skin": 0.7232841967758473,
+            "face_clip": 0.9760844111442566,
+            "face_hist": 0.9120588829916738,
+            "face_ssim": 0.5891601135056357,
+            "upper_clip": 0.9709386229515076,
+            "upper_ssim": 0.5661941930466149
+          },
+          "quality": {
+            "safe_total": 4.24966680615941,
+            "garment_score": 1.4825104934868052,
+            "identity_score": 1.459973524383508,
+            "preserve_ssim": 0.6389883603478935,
+            "full_ssim": 0.529142514363534,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7307837920107443,
+            "transfer_gain": 0.3961086561010443,
+            "upper_edit_ssim": 0.5154750605678483
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\20__014.png",
+          "metrics": {
+            "garment_clip": 0.6335164904594421,
+            "garment_hist": 0.6315925630174497,
+            "garment_skin": 0.6880459148407685,
+            "face_clip": 0.9754246473312378,
+            "face_hist": 0.9361174954464471,
+            "face_ssim": 0.6987740530657152,
+            "upper_clip": 0.9718273878097534,
+            "upper_ssim": 0.7268251936508451
+          },
+          "quality": {
+            "safe_total": 4.368266420513355,
+            "garment_score": 1.464192851633548,
+            "identity_score": 1.56087673670944,
+            "preserve_ssim": 0.7594166872115912,
+            "full_ssim": 0.6444077870385125,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.707000918946819,
+            "transfer_gain": 0.37779101424778716,
+            "upper_edit_ssim": 0.6616569781917278
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "21__015.png",
+      "pair_id": "21__015",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.2184612555561054,
+      "base_quality": {
+        "safe_total": 3.7775568899055085,
+        "garment_score": 1.3445949683005116,
+        "identity_score": 1.4686943329111906,
+        "preserve_ssim": 0.5133612851071315,
+        "full_ssim": 0.5969228518844228,
+        "skin_guard": 0.6946569514736389,
+        "print_detail_score": 0.45860623374989246,
+        "transfer_gain": 0.1261337127444062,
+        "upper_edit_ssim": 0.8464093230169332
+      },
+      "candidate_scores": {
+        "v6_base": 3.7775568899055085,
+        "leffa_crop": 3.705952083714481,
+        "fashn_v15": 3.583261547445065,
+        "fashn_v15_t50": 3.568052532910393,
+        "fashn_v15_s20": 3.486371469667107,
+        "flux2_seed1": 3.6131279000097707,
+        "flux2_seed2": 3.7010355849784515
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\21__015.png",
+          "metrics": {
+            "garment_clip": 0.48193758726119995,
+            "garment_hist": 0.8015614625329371,
+            "garment_skin": 0.36013643281306773,
+            "face_clip": 0.9446935653686523,
+            "face_hist": 0.8869935682422891,
+            "face_ssim": 0.6260312337033869,
+            "upper_clip": 0.9830740690231323,
+            "upper_ssim": 0.9367152745224864
+          },
+          "quality": {
+            "safe_total": 3.7775568899055085,
+            "garment_score": 1.3445949683005116,
+            "identity_score": 1.4686943329111906,
+            "preserve_ssim": 0.5133612851071315,
+            "full_ssim": 0.5969228518844228,
+            "skin_guard": 0.6946569514736389,
+            "print_detail_score": 0.45860623374989246,
+            "transfer_gain": 0.1261337127444062,
+            "upper_edit_ssim": 0.8464093230169332
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\21__015.png",
+          "metrics": {
+            "garment_clip": 0.4703238904476166,
+            "garment_hist": 0.7966089630632252,
+            "garment_skin": 0.33676938675700946,
+            "face_clip": 0.9493010640144348,
+            "face_hist": 0.8832989896115713,
+            "face_ssim": 0.6281080216531845,
+            "upper_clip": 0.981874942779541,
+            "upper_ssim": 0.7618302581869151
+          },
+          "quality": {
+            "safe_total": 3.705952083714481,
+            "garment_score": 1.3169764556163515,
+            "identity_score": 1.4694661693691506,
+            "preserve_ssim": 0.529728242515225,
+            "full_ssim": 0.569010536706863,
+            "skin_guard": 0.6110727550298602,
+            "print_detail_score": 0.42374315282778763,
+            "transfer_gain": 0.09851520006024606,
+            "upper_edit_ssim": 0.7017835251239769
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\21__015.png",
+          "metrics": {
+            "garment_clip": 0.48722946643829346,
+            "garment_hist": 0.75600402716295,
+            "garment_skin": 0.3359170903961948,
+            "face_clip": 0.9494511485099792,
+            "face_hist": 0.8867355277175148,
+            "face_ssim": 0.5861831605514307,
+            "upper_clip": 0.9818471670150757,
+            "upper_ssim": 0.9332642480518967
+          },
+          "quality": {
+            "safe_total": 3.583261547445065,
+            "garment_score": 1.2784340342517087,
+            "identity_score": 1.4378558466417868,
+            "preserve_ssim": 0.539864711867489,
+            "full_ssim": 0.6138943443740775,
+            "skin_guard": 0.6227978874652367,
+            "print_detail_score": 0.31623945394671854,
+            "transfer_gain": 0.059972778695603246,
+            "upper_edit_ssim": 0.8569912620380803
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\21__015.png",
+          "metrics": {
+            "garment_clip": 0.48739105463027954,
+            "garment_hist": 0.7695196284793956,
+            "garment_skin": 0.33513398899858554,
+            "face_clip": 0.9471989870071411,
+            "face_hist": 0.885287783849374,
+            "face_ssim": 0.5245790244633088,
+            "upper_clip": 0.982879638671875,
+            "upper_ssim": 0.9333399584977351
+          },
+          "quality": {
+            "safe_total": 3.568052532910393,
+            "garment_score": 1.2927785049283862,
+            "identity_score": 1.3873071245243203,
+            "preserve_ssim": 0.5374168857740289,
+            "full_ssim": 0.6119874002792789,
+            "skin_guard": 0.620669418768403,
+            "print_detail_score": 0.34460143375863844,
+            "transfer_gain": 0.07431724937228079,
+            "upper_edit_ssim": 0.8569483638406131
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\21__015.png",
+          "metrics": {
+            "garment_clip": 0.47956401109695435,
+            "garment_hist": 0.7466791317296941,
+            "garment_skin": 0.3374887870428936,
+            "face_clip": 0.9440812468528748,
+            "face_hist": 0.8889941426906515,
+            "face_ssim": 0.47536692176066886,
+            "upper_clip": 0.9838823676109314,
+            "upper_ssim": 0.936000895652975
+          },
+          "quality": {
+            "safe_total": 3.486371469667107,
+            "garment_score": 1.2662892396236156,
+            "identity_score": 1.3492411634664423,
+            "preserve_ssim": 0.531585400852417,
+            "full_ssim": 0.6092401722702857,
+            "skin_guard": 0.6297473648330544,
+            "print_detail_score": 0.3420634327885416,
+            "transfer_gain": 0.04782798406751021,
+            "upper_edit_ssim": 0.8603758454464647
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "print_detail_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\21__015.png",
+          "metrics": {
+            "garment_clip": 0.46479013562202454,
+            "garment_hist": 0.7550280156182724,
+            "garment_skin": 0.25804329430018574,
+            "face_clip": 0.9764105081558228,
+            "face_hist": 0.9410202601887404,
+            "face_ssim": 0.7127148165484882,
+            "upper_clip": 0.9802569150924683,
+            "upper_ssim": 0.813476247836985
+          },
+          "quality": {
+            "safe_total": 3.6131279000097707,
+            "garment_score": 1.2099793421540488,
+            "identity_score": 1.5767075318078385,
+            "preserve_ssim": 0.5559343586324028,
+            "full_ssim": 0.6797689398455788,
+            "skin_guard": 0.3004449155466063,
+            "print_detail_score": 0.47688492194481225,
+            "transfer_gain": -0.008481913402056618,
+            "upper_edit_ssim": 0.7646833548360691
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\21__015.png",
+          "metrics": {
+            "garment_clip": 0.4820597171783447,
+            "garment_hist": 0.7576625767715574,
+            "garment_skin": 0.27620560012324225,
+            "face_clip": 0.9725998044013977,
+            "face_hist": 0.9435350362848529,
+            "face_ssim": 0.7816744797653089,
+            "upper_clip": 0.9809579849243164,
+            "upper_ssim": 0.6123060351494682
+          },
+          "quality": {
+            "safe_total": 3.7010355849784515,
+            "garment_score": 1.2334069214124828,
+            "identity_score": 1.632255392074199,
+            "preserve_ssim": 0.5164390532713949,
+            "full_ssim": 0.6027821137472021,
+            "skin_guard": 0.33357127668887254,
+            "print_detail_score": 0.5160769771737016,
+            "transfer_gain": 0.014945665856377355,
+            "upper_edit_ssim": 0.5978186062774946
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "skin_artifact_guard"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "23__016.png",
+      "pair_id": "23__016",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.2364985893967693,
+      "base_quality": {
+        "safe_total": 4.415652432327758,
+        "garment_score": 1.5206047596037848,
+        "identity_score": 1.6939559469653804,
+        "preserve_ssim": 0.6703934068765205,
+        "full_ssim": 0.48686850007734583,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.535761454982582,
+        "transfer_gain": 0.28410617020701556,
+        "upper_edit_ssim": 0.5491308486816537
+      },
+      "candidate_scores": {
+        "v6_base": 4.415652432327758,
+        "leffa_crop": 3.132934922397319,
+        "fashn_v15": 4.331719150224721,
+        "fashn_v15_t50": 4.375403295746311,
+        "fashn_v15_s20": 4.39330066522727,
+        "flux2_seed1": 3.9767630767412943,
+        "flux2_seed2": 3.9972189031311616
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\23__016.png",
+          "metrics": {
+            "garment_clip": 0.6218826770782471,
+            "garment_hist": 0.7188886527318172,
+            "garment_skin": 0.6414322276899823,
+            "face_clip": 0.9837305545806885,
+            "face_hist": 0.926518178680659,
+            "face_ssim": 0.8676669322188291,
+            "upper_clip": 0.9755911827087402,
+            "upper_ssim": 0.6269363502580627
+          },
+          "quality": {
+            "safe_total": 4.415652432327758,
+            "garment_score": 1.5206047596037848,
+            "identity_score": 1.6939559469653804,
+            "preserve_ssim": 0.6703934068765205,
+            "full_ssim": 0.48686850007734583,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.535761454982582,
+            "transfer_gain": 0.28410617020701556,
+            "upper_edit_ssim": 0.5491308486816537
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\23__016.png",
+          "metrics": {
+            "garment_clip": 0.6133152842521667,
+            "garment_hist": 0.5568507195638522,
+            "garment_skin": 0.23595399448515486,
+            "face_clip": 0.9548168182373047,
+            "face_hist": 0.9291108470109715,
+            "face_ssim": 0.4931659194351715,
+            "upper_clip": 0.9392955899238586,
+            "upper_ssim": 0.32538661843214406
+          },
+          "quality": {
+            "safe_total": 3.132934922397319,
+            "garment_score": 1.0348274010849705,
+            "identity_score": 1.3798478648601347,
+            "preserve_ssim": 0.485068795740793,
+            "full_ssim": 0.31073995201751714,
+            "skin_guard": 0.3258648425371087,
+            "print_detail_score": 0.6602617479816268,
+            "transfer_gain": -0.20167118831179875,
+            "upper_edit_ssim": 0.30874954186490167
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\23__016.png",
+          "metrics": {
+            "garment_clip": 0.604060709476471,
+            "garment_hist": 0.7179342728202651,
+            "garment_skin": 0.6639760479943514,
+            "face_clip": 0.977764904499054,
+            "face_hist": 0.9152197336900254,
+            "face_ssim": 0.7330182927684705,
+            "upper_clip": 0.9763112664222717,
+            "upper_ssim": 0.6311303166706792
+          },
+          "quality": {
+            "safe_total": 4.331719150224721,
+            "garment_score": 1.5293340198886436,
+            "identity_score": 1.578377212378461,
+            "preserve_ssim": 0.6846707671702236,
+            "full_ssim": 0.501022936520847,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5464292439136835,
+            "transfer_gain": 0.2928354304918743,
+            "upper_edit_ssim": 0.551708805608329
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\23__016.png",
+          "metrics": {
+            "garment_clip": 0.5975075960159302,
+            "garment_hist": 0.7205825992597404,
+            "garment_skin": 0.6616335155278886,
+            "face_clip": 0.9818152785301208,
+            "face_hist": 0.9225634213441968,
+            "face_ssim": 0.7811963771430839,
+            "upper_clip": 0.977392852306366,
+            "upper_ssim": 0.6290265998929424
+          },
+          "quality": {
+            "safe_total": 4.375403295746311,
+            "garment_score": 1.5278690342380032,
+            "identity_score": 1.6223901374740848,
+            "preserve_ssim": 0.6848425767615066,
+            "full_ssim": 0.5012193299027035,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5574734596030713,
+            "transfer_gain": 0.291370444841234,
+            "upper_edit_ssim": 0.549905004161163
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\23__016.png",
+          "metrics": {
+            "garment_clip": 0.6278761625289917,
+            "garment_hist": 0.7084672933423333,
+            "garment_skin": 0.663179542334251,
+            "face_clip": 0.9799469113349915,
+            "face_hist": 0.9219888371387606,
+            "face_ssim": 0.7807586920564618,
+            "upper_clip": 0.9790688157081604,
+            "upper_ssim": 0.63452245609311
+          },
+          "quality": {
+            "safe_total": 4.39330066522727,
+            "garment_score": 1.5278491444388518,
+            "identity_score": 1.6214986506136173,
+            "preserve_ssim": 0.6925250453374123,
+            "full_ssim": 0.5064230862423921,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5971567805922238,
+            "transfer_gain": 0.2913505550420825,
+            "upper_edit_ssim": 0.5520580002751312
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\23__016.png",
+          "metrics": {
+            "garment_clip": 0.6423894166946411,
+            "garment_hist": 0.6408194329757141,
+            "garment_skin": 0.5174155050644157,
+            "face_clip": 0.9762781858444214,
+            "face_hist": 0.9467394311790204,
+            "face_ssim": 0.5464569630228225,
+            "upper_clip": 0.9870592355728149,
+            "upper_ssim": 0.672601523770857
+          },
+          "quality": {
+            "safe_total": 3.9767630767412943,
+            "garment_score": 1.3499187717494538,
+            "identity_score": 1.4481675604346087,
+            "preserve_ssim": 0.7766256937886477,
+            "full_ssim": 0.5904553488401978,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5918618627747443,
+            "transfer_gain": 0.11342018235268458,
+            "upper_edit_ssim": 0.6084335778514385
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\23__016.png",
+          "metrics": {
+            "garment_clip": 0.6078004837036133,
+            "garment_hist": 0.6729250526421764,
+            "garment_skin": 0.5703245201310884,
+            "face_clip": 0.9754876494407654,
+            "face_hist": 0.9378906356281207,
+            "face_ssim": 0.4555809155016033,
+            "upper_clip": 0.9833844900131226,
+            "upper_ssim": 0.6019575051592433
+          },
+          "quality": {
+            "safe_total": 3.9972189031311616,
+            "garment_score": 1.4110811414861557,
+            "identity_score": 1.3696277748316033,
+            "preserve_ssim": 0.7432980835020192,
+            "full_ssim": 0.5688243006796004,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.618381553672344,
+            "transfer_gain": 0.17458255208938644,
+            "upper_edit_ssim": 0.5455758248880762
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "24__02.png",
+      "pair_id": "24__02",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.2942579729094652,
+      "base_quality": {
+        "safe_total": 4.31908805882804,
+        "garment_score": 1.3841261263203681,
+        "identity_score": 1.7299544178204276,
+        "preserve_ssim": 0.7265691960766347,
+        "full_ssim": 0.6922340263393559,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.7134678484130591,
+        "transfer_gain": 0.08986815341090293,
+        "upper_edit_ssim": 0.8239284017246242
+      },
+      "candidate_scores": {
+        "v6_base": 4.31908805882804,
+        "leffa_crop": 3.5311725360806903,
+        "fashn_v15": 4.162432112776112,
+        "fashn_v15_t50": 4.256502820328438,
+        "fashn_v15_s20": 4.192347433883179,
+        "flux2_seed1": 3.930487950880579,
+        "flux2_seed2": 3.992837831348241
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\24__02.png",
+          "metrics": {
+            "garment_clip": 0.4840652048587799,
+            "garment_hist": 0.7174312916912533,
+            "garment_skin": 0.5351008313553035,
+            "face_clip": 0.9844451546669006,
+            "face_hist": 0.9638482738265588,
+            "face_ssim": 0.8844675245329093,
+            "upper_clip": 0.984651505947113,
+            "upper_ssim": 0.8801285346732873
+          },
+          "quality": {
+            "safe_total": 4.31908805882804,
+            "garment_score": 1.3841261263203681,
+            "identity_score": 1.7299544178204276,
+            "preserve_ssim": 0.7265691960766347,
+            "full_ssim": 0.6922340263393559,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7134678484130591,
+            "transfer_gain": 0.08986815341090293,
+            "upper_edit_ssim": 0.8239284017246242
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\24__02.png",
+          "metrics": {
+            "garment_clip": 0.5043901205062866,
+            "garment_hist": 0.6607015826988197,
+            "garment_skin": 0.5487969974085978,
+            "face_clip": 0.9406452775001526,
+            "face_hist": 0.8980967284341406,
+            "face_ssim": 0.2737241160646664,
+            "upper_clip": 0.9366767406463623,
+            "upper_ssim": 0.346718703423062
+          },
+          "quality": {
+            "safe_total": 3.5311725360806903,
+            "garment_score": 1.3401255372276648,
+            "identity_score": 1.1824614248698289,
+            "preserve_ssim": 0.4330679855674676,
+            "full_ssim": 0.3705872390846432,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6103149306049316,
+            "transfer_gain": 0.045867564318199605,
+            "upper_edit_ssim": 0.3485338011238404
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\24__02.png",
+          "metrics": {
+            "garment_clip": 0.5170444846153259,
+            "garment_hist": 0.6752236842371767,
+            "garment_skin": 0.5484677301956071,
+            "face_clip": 0.9881900548934937,
+            "face_hist": 0.9465595674970217,
+            "face_ssim": 0.7807606916075666,
+            "upper_clip": 0.9842129945755005,
+            "upper_ssim": 0.8817927341270201
+          },
+          "quality": {
+            "safe_total": 4.162432112776112,
+            "garment_score": 1.36091464415373,
+            "identity_score": 1.6385159307925634,
+            "preserve_ssim": 0.706306064718299,
+            "full_ssim": 0.6934261808126553,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.651551417376307,
+            "transfer_gain": 0.06665667124426489,
+            "upper_edit_ssim": 0.8274029739707254
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\24__02.png",
+          "metrics": {
+            "garment_clip": 0.5068569779396057,
+            "garment_hist": 0.6809939885766696,
+            "garment_skin": 0.5455495794486297,
+            "face_clip": 0.9893142580986023,
+            "face_hist": 0.958012605617217,
+            "face_ssim": 0.8919874015409067,
+            "upper_clip": 0.9846576452255249,
+            "upper_ssim": 0.8822063269681701
+          },
+          "quality": {
+            "safe_total": 4.256502820328438,
+            "garment_score": 1.3609983631966511,
+            "identity_score": 1.7342226607968807,
+            "preserve_ssim": 0.7074895419496187,
+            "full_ssim": 0.6960958626559062,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6573867460965367,
+            "transfer_gain": 0.06674039028718592,
+            "upper_edit_ssim": 0.830147281368329
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\24__02.png",
+          "metrics": {
+            "garment_clip": 0.4987071752548218,
+            "garment_hist": 0.668054179984842,
+            "garment_skin": 0.5450768486311744,
+            "face_clip": 0.9889116287231445,
+            "face_hist": 0.9609762251112148,
+            "face_ssim": 0.8501487484552829,
+            "upper_clip": 0.9861721992492676,
+            "upper_ssim": 0.8852850998934494
+          },
+          "quality": {
+            "safe_total": 4.192347433883179,
+            "garment_score": 1.3431501045586358,
+            "identity_score": 1.7025638510421917,
+            "preserve_ssim": 0.7096761495674557,
+            "full_ssim": 0.6941427351676326,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6435179087962181,
+            "transfer_gain": 0.04889213164917061,
+            "upper_edit_ssim": 0.8311032145730676
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\24__02.png",
+          "metrics": {
+            "garment_clip": 0.4925982356071472,
+            "garment_hist": 0.6666894119615391,
+            "garment_skin": 0.5011494627372399,
+            "face_clip": 0.9815295934677124,
+            "face_hist": 0.9440836149491874,
+            "face_ssim": 0.6741595391440935,
+            "upper_clip": 0.9793130159378052,
+            "upper_ssim": 0.5387990431912741
+          },
+          "quality": {
+            "safe_total": 3.930487950880579,
+            "garment_score": 1.3062597444534818,
+            "identity_score": 1.5488951007652025,
+            "preserve_ssim": 0.5678334754234425,
+            "full_ssim": 0.543134532548709,
+            "skin_guard": 0.9138330111821497,
+            "print_detail_score": 0.7411136342422422,
+            "transfer_gain": 0.012001771544016604,
+            "upper_edit_ssim": 0.5185390061160285
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\24__02.png",
+          "metrics": {
+            "garment_clip": 0.5048980116844177,
+            "garment_hist": 0.6448438628595853,
+            "garment_skin": 0.5011828827274071,
+            "face_clip": 0.9810733795166016,
+            "face_hist": 0.9539614387082374,
+            "face_ssim": 0.8193473160816319,
+            "upper_clip": 0.9814627170562744,
+            "upper_ssim": 0.510111007318618
+          },
+          "quality": {
+            "safe_total": 3.992837831348241,
+            "garment_score": 1.2871746158648663,
+            "identity_score": 1.6707712014210716,
+            "preserve_ssim": 0.5474069330894485,
+            "full_ssim": 0.4820553248213028,
+            "skin_guard": 0.9625536194585796,
+            "print_detail_score": 0.6985190216669873,
+            "transfer_gain": -0.007083357044598948,
+            "upper_edit_ssim": 0.4696996011602221
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "preservation_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "26__03.png",
+      "pair_id": "26__03",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.4246756156256017,
+      "base_quality": {
+        "safe_total": 4.553742132441909,
+        "garment_score": 1.5156658587972698,
+        "identity_score": 1.8313177808004668,
+        "preserve_ssim": 0.7976020829423545,
+        "full_ssim": 0.6844180203543171,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.5542290618828185,
+        "transfer_gain": 0.09099024317166804,
+        "upper_edit_ssim": 0.7514956161614472
+      },
+      "candidate_scores": {
+        "v6_base": 4.553742132441909,
+        "leffa_crop": 3.547275125245474,
+        "fashn_v15": 4.481659685846919,
+        "fashn_v15_t50": 4.506499562812933,
+        "fashn_v15_s20": 4.477789219608185,
+        "flux2_seed1": 4.209463767204735,
+        "flux2_seed2": 4.438234192879839
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\26__03.png",
+          "metrics": {
+            "garment_clip": 0.4929642379283905,
+            "garment_hist": 0.6313415601563013,
+            "garment_skin": 0.8320059299386428,
+            "face_clip": 0.994706392288208,
+            "face_hist": 0.9836955732820314,
+            "face_ssim": 0.998055321125092,
+            "upper_clip": 0.9671452045440674,
+            "upper_ssim": 0.7971839776325607
+          },
+          "quality": {
+            "safe_total": 4.553742132441909,
+            "garment_score": 1.5156658587972698,
+            "identity_score": 1.8313177808004668,
+            "preserve_ssim": 0.7976020829423545,
+            "full_ssim": 0.6844180203543171,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5542290618828185,
+            "transfer_gain": 0.09099024317166804,
+            "upper_edit_ssim": 0.7514956161614472
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\26__03.png",
+          "metrics": {
+            "garment_clip": 0.4286056160926819,
+            "garment_hist": 0.6073162994922681,
+            "garment_skin": 0.8124328135475047,
+            "face_clip": 0.9222877025604248,
+            "face_hist": 0.7199788390614663,
+            "face_ssim": 0.1019547185676283,
+            "upper_clip": 0.9104940891265869,
+            "upper_ssim": 0.35808510488031325
+          },
+          "quality": {
+            "safe_total": 3.547275125245474,
+            "garment_score": 1.4488147860391962,
+            "identity_score": 0.9363372649313539,
+            "preserve_ssim": 0.6425468659242645,
+            "full_ssim": 0.4242027825338788,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6787466099768493,
+            "transfer_gain": 0.02413917041359448,
+            "upper_edit_ssim": 0.337101046170047
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\26__03.png",
+          "metrics": {
+            "garment_clip": 0.4522108733654022,
+            "garment_hist": 0.6151580993158624,
+            "garment_skin": 0.8214213175448374,
+            "face_clip": 0.9944887757301331,
+            "face_hist": 0.9795896009775891,
+            "face_ssim": 0.9979147268336817,
+            "upper_clip": 0.9682034850120544,
+            "upper_ssim": 0.782601423778606
+          },
+          "quality": {
+            "safe_total": 4.481659685846919,
+            "garment_score": 1.4736242467522378,
+            "identity_score": 1.8290933917260703,
+            "preserve_ssim": 0.8002558779935358,
+            "full_ssim": 0.6772308037450205,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.552124669442376,
+            "transfer_gain": 0.048948631126636055,
+            "upper_edit_ssim": 0.7334903541598986
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\26__03.png",
+          "metrics": {
+            "garment_clip": 0.45886537432670593,
+            "garment_hist": 0.6185003422630778,
+            "garment_skin": 0.8211474830580766,
+            "face_clip": 0.9933181405067444,
+            "face_hist": 0.9925391814711587,
+            "face_ssim": 0.9985448879713779,
+            "upper_clip": 0.9654591083526611,
+            "upper_ssim": 0.7834359527466483
+          },
+          "quality": {
+            "safe_total": 4.506499562812933,
+            "garment_score": 1.4797571385136257,
+            "identity_score": 1.8358197240087952,
+            "preserve_ssim": 0.8139914288418177,
+            "full_ssim": 0.6866907802043929,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5566014388547393,
+            "transfer_gain": 0.055081522888023926,
+            "upper_edit_ssim": 0.7353459849907686
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\26__03.png",
+          "metrics": {
+            "garment_clip": 0.45488229393959045,
+            "garment_hist": 0.6089670682731455,
+            "garment_skin": 0.8213117727937101,
+            "face_clip": 0.9931085705757141,
+            "face_hist": 0.9820080741043125,
+            "face_ssim": 0.9977535306844502,
+            "upper_clip": 0.9702116250991821,
+            "upper_ssim": 0.7826700432864444
+          },
+          "quality": {
+            "safe_total": 4.477789219608185,
+            "garment_score": 1.4678005222715789,
+            "identity_score": 1.8302821614974827,
+            "preserve_ssim": 0.8121915586199986,
+            "full_ssim": 0.6800311368168457,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5508063422116087,
+            "transfer_gain": 0.043124906645977124,
+            "upper_edit_ssim": 0.7268214160144764
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\26__03.png",
+          "metrics": {
+            "garment_clip": 0.41243892908096313,
+            "garment_hist": 0.6204280767554541,
+            "garment_skin": 0.7801522357366286,
+            "face_clip": 0.9647846221923828,
+            "face_hist": 0.8881171202116871,
+            "face_ssim": 0.7127170100848966,
+            "upper_clip": 0.9698314070701599,
+            "upper_ssim": 0.5961401979968958
+          },
+          "quality": {
+            "safe_total": 4.209463767204735,
+            "garment_score": 1.4325606328658562,
+            "identity_score": 1.5420396922560922,
+            "preserve_ssim": 0.8638299398897797,
+            "full_ssim": 0.7083457277548937,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.655010572408542,
+            "transfer_gain": 0.007885017240254477,
+            "upper_edit_ssim": 0.5654734517389991
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\26__03.png",
+          "metrics": {
+            "garment_clip": 0.4232099652290344,
+            "garment_hist": 0.6021010086713401,
+            "garment_skin": 0.784220681069074,
+            "face_clip": 0.979632556438446,
+            "face_hist": 0.939392150881148,
+            "face_ssim": 0.972527944363295,
+            "upper_clip": 0.9742307066917419,
+            "upper_ssim": 0.810180463068509
+          },
+          "quality": {
+            "safe_total": 4.438234192879839,
+            "garment_score": 1.4197606064318935,
+            "identity_score": 1.7834239467451496,
+            "preserve_ssim": 0.9026153240749073,
+            "full_ssim": 0.7940320083302088,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6412708886807741,
+            "transfer_gain": -0.004915009193708242,
+            "upper_edit_ssim": 0.7692373930199474
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "4__04.png",
+      "pair_id": "4__04",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.2928657378829085,
+      "base_quality": {
+        "safe_total": 4.322969211717959,
+        "garment_score": 1.376020900465126,
+        "identity_score": 1.678345987728449,
+        "preserve_ssim": 0.6835903635924475,
+        "full_ssim": 0.6518456575363075,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.9446090040162008,
+        "transfer_gain": 0.08315516258221756,
+        "upper_edit_ssim": 0.7825122989979909
+      },
+      "candidate_scores": {
+        "v6_base": 4.322969211717959,
+        "leffa_crop": 4.06027118880472,
+        "fashn_v15": 4.072585936677677,
+        "fashn_v15_t50": 4.112359423161319,
+        "fashn_v15_s20": 4.137291038462114,
+        "flux2_seed1": 4.344697151299323,
+        "flux2_seed2": 4.2793674521172935
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\4__04.png",
+          "metrics": {
+            "garment_clip": 0.6019506454467773,
+            "garment_hist": 0.686932155448399,
+            "garment_skin": 0.506153695057568,
+            "face_clip": 0.9824480414390564,
+            "face_hist": 0.9647045244401036,
+            "face_ssim": 0.8235745100947951,
+            "upper_clip": 0.9708223938941956,
+            "upper_ssim": 0.8575086296839908
+          },
+          "quality": {
+            "safe_total": 4.322969211717959,
+            "garment_score": 1.376020900465126,
+            "identity_score": 1.678345987728449,
+            "preserve_ssim": 0.6835903635924475,
+            "full_ssim": 0.6518456575363075,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.9446090040162008,
+            "transfer_gain": 0.08315516258221756,
+            "upper_edit_ssim": 0.7825122989979909
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\4__04.png",
+          "metrics": {
+            "garment_clip": 0.6704474091529846,
+            "garment_hist": 0.7395937001983861,
+            "garment_skin": 0.4911251568792979,
+            "face_clip": 0.9586958885192871,
+            "face_hist": 0.9607446813794994,
+            "face_ssim": 0.6081424801390047,
+            "upper_clip": 0.9601404666900635,
+            "upper_ssim": 0.6387267053406936
+          },
+          "quality": {
+            "safe_total": 4.06027118880472,
+            "garment_score": 1.450075901538892,
+            "identity_score": 1.4945604187637274,
+            "preserve_ssim": 0.3560022903653296,
+            "full_ssim": 0.4030351902604339,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8146090071622141,
+            "transfer_gain": 0.1572101636559835,
+            "upper_edit_ssim": 0.5906115639013025
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\4__04.png",
+          "metrics": {
+            "garment_clip": 0.5528716444969177,
+            "garment_hist": 0.6377767384020219,
+            "garment_skin": 0.5174500097828227,
+            "face_clip": 0.9798924922943115,
+            "face_hist": 0.9535750111259249,
+            "face_ssim": 0.8441260311791744,
+            "upper_clip": 0.9600158333778381,
+            "upper_ssim": 0.7998929528706068
+          },
+          "quality": {
+            "safe_total": 4.072585936677677,
+            "garment_score": 1.3107905773781083,
+            "identity_score": 1.6857379954264595,
+            "preserve_ssim": 0.5533603722289,
+            "full_ssim": 0.5420394926164593,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7222223910582749,
+            "transfer_gain": 0.01792483949519985,
+            "upper_edit_ssim": 0.7255725278037474
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "preservation_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\4__04.png",
+          "metrics": {
+            "garment_clip": 0.5563565492630005,
+            "garment_hist": 0.64024321981189,
+            "garment_skin": 0.5117194972645368,
+            "face_clip": 0.9810566902160645,
+            "face_hist": 0.9547327877731369,
+            "face_ssim": 0.8449606277578359,
+            "upper_clip": 0.9605532288551331,
+            "upper_ssim": 0.8001424635341343
+          },
+          "quality": {
+            "safe_total": 4.112359423161319,
+            "garment_score": 1.3105997844466817,
+            "identity_score": 1.68749918831734,
+            "preserve_ssim": 0.5509085210363668,
+            "full_ssim": 0.53998404411269,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8265449065099197,
+            "transfer_gain": 0.017734046563773198,
+            "upper_edit_ssim": 0.7268114583409401
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "preservation_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\4__04.png",
+          "metrics": {
+            "garment_clip": 0.5809908509254456,
+            "garment_hist": 0.6347883301704959,
+            "garment_skin": 0.5247822107195267,
+            "face_clip": 0.9837071895599365,
+            "face_hist": 0.9560438186430624,
+            "face_ssim": 0.847477344839688,
+            "upper_clip": 0.964627742767334,
+            "upper_ssim": 0.8032977113767931
+          },
+          "quality": {
+            "safe_total": 4.137291038462114,
+            "garment_score": 1.3242501615973685,
+            "identity_score": 1.6918436815468827,
+            "preserve_ssim": 0.5379948629067873,
+            "full_ssim": 0.5301300901620634,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8387269121941368,
+            "transfer_gain": 0.03138442371446004,
+            "upper_edit_ssim": 0.7188170151695695
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "preservation_drop",
+            "print_detail_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\4__04.png",
+          "metrics": {
+            "garment_clip": 0.4285653531551361,
+            "garment_hist": 0.678157672875727,
+            "garment_skin": 0.5836364966563972,
+            "face_clip": 0.985061526298523,
+            "face_hist": 0.9668362109810117,
+            "face_ssim": 0.8455262800040687,
+            "upper_clip": 0.9879226088523865,
+            "upper_ssim": 0.7475092253274035
+          },
+          "quality": {
+            "safe_total": 4.344697151299323,
+            "garment_score": 1.3551269539176523,
+            "identity_score": 1.7012839197028458,
+            "preserve_ssim": 0.79779270733779,
+            "full_ssim": 0.8139402756200645,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8637659101762837,
+            "transfer_gain": 0.06226121603474377,
+            "upper_edit_ssim": 0.7429473064734892
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\4__04.png",
+          "metrics": {
+            "garment_clip": 0.4180339276790619,
+            "garment_hist": 0.6803176011981461,
+            "garment_skin": 0.5792551239123448,
+            "face_clip": 0.9842231869697571,
+            "face_hist": 0.9634844308635344,
+            "face_ssim": 0.8414824838595508,
+            "upper_clip": 0.9790815114974976,
+            "upper_ssim": 0.7400225132654404
+          },
+          "quality": {
+            "safe_total": 4.2793674521172935,
+            "garment_score": 1.3500042753238441,
+            "identity_score": 1.694185682453011,
+            "preserve_ssim": 0.7019029534864207,
+            "full_ssim": 0.7452351235034597,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8544673988069059,
+            "transfer_gain": 0.057138537440935666,
+            "upper_edit_ssim": 0.717829250755095
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "5__05.png",
+      "pair_id": "5__05",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.1239985297319999,
+      "base_quality": {
+        "safe_total": 4.353125265617107,
+        "garment_score": 1.4189317563274702,
+        "identity_score": 1.7724937475100229,
+        "preserve_ssim": 0.6510985482508835,
+        "full_ssim": 0.5981510494533069,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.49789670450976264,
+        "transfer_gain": 0.2949332265954703,
+        "upper_edit_ssim": 0.757444484239187
+      },
+      "candidate_scores": {
+        "v6_base": 4.353125265617107,
+        "leffa_crop": 3.7687110793052967,
+        "fashn_v15": 4.253652345591533,
+        "fashn_v15_t50": 4.222592421199284,
+        "fashn_v15_s20": 4.319620190398758,
+        "flux2_seed1": 3.5327501872500933,
+        "flux2_seed2": 3.972027298039321
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\5__05.png",
+          "metrics": {
+            "garment_clip": 0.43658676743507385,
+            "garment_hist": 0.7906691194099996,
+            "garment_skin": 0.4994146906699214,
+            "face_clip": 0.9835494756698608,
+            "face_hist": 0.9269158537359842,
+            "face_ssim": 0.9685736551918804,
+            "upper_clip": 0.9638313055038452,
+            "upper_ssim": 0.804555713496378
+          },
+          "quality": {
+            "safe_total": 4.353125265617107,
+            "garment_score": 1.4189317563274702,
+            "identity_score": 1.7724937475100229,
+            "preserve_ssim": 0.6510985482508835,
+            "full_ssim": 0.5981510494533069,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.49789670450976264,
+            "transfer_gain": 0.2949332265954703,
+            "upper_edit_ssim": 0.757444484239187
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\5__05.png",
+          "metrics": {
+            "garment_clip": 0.47894302010536194,
+            "garment_hist": 0.6575404113761647,
+            "garment_skin": 0.4325358104215412,
+            "face_clip": 0.970361590385437,
+            "face_hist": 0.8242028268421439,
+            "face_ssim": 0.8307707155302766,
+            "upper_clip": 0.9237735867500305,
+            "upper_ssim": 0.6338880695539592
+          },
+          "quality": {
+            "safe_total": 3.7687110793052967,
+            "garment_score": 1.239273518372082,
+            "identity_score": 1.5937913216530377,
+            "preserve_ssim": 0.5420182317488351,
+            "full_ssim": 0.47510590084393006,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.3404934290167626,
+            "transfer_gain": 0.11527498864008212,
+            "upper_edit_ssim": 0.5933879917752306
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\5__05.png",
+          "metrics": {
+            "garment_clip": 0.4582356810569763,
+            "garment_hist": 0.6904187658489923,
+            "garment_skin": 0.4130021498191078,
+            "face_clip": 0.9920331835746765,
+            "face_hist": 0.9966084111229191,
+            "face_ssim": 0.9979513343223466,
+            "upper_clip": 0.9911101460456848,
+            "upper_ssim": 0.9203841504524072
+          },
+          "quality": {
+            "safe_total": 4.253652345591533,
+            "garment_score": 1.252506527221013,
+            "identity_score": 1.8423276778570228,
+            "preserve_ssim": 0.7478651775013688,
+            "full_ssim": 0.7472624447993701,
+            "skin_guard": 0.9075974690299062,
+            "print_detail_score": 0.6838623919379905,
+            "transfer_gain": 0.1285079974890131,
+            "upper_edit_ssim": 0.8919430179446399
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\5__05.png",
+          "metrics": {
+            "garment_clip": 0.45891639590263367,
+            "garment_hist": 0.6858300630981509,
+            "garment_skin": 0.40130101266111917,
+            "face_clip": 0.9925975203514099,
+            "face_hist": 0.9755720411329032,
+            "face_ssim": 0.9972722823179674,
+            "upper_clip": 0.9906154274940491,
+            "upper_ssim": 0.9267082575905439
+          },
+          "quality": {
+            "safe_total": 4.222592421199284,
+            "garment_score": 1.2389553872648589,
+            "identity_score": 1.8302847900817036,
+            "preserve_ssim": 0.7515679987070356,
+            "full_ssim": 0.7532948252822531,
+            "skin_guard": 0.8616585209366482,
+            "print_detail_score": 0.7094491693074582,
+            "transfer_gain": 0.114956857532859,
+            "upper_edit_ssim": 0.8983111583051344
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\5__05.png",
+          "metrics": {
+            "garment_clip": 0.5004953145980835,
+            "garment_hist": 0.7091271602729103,
+            "garment_skin": 0.4107499657311129,
+            "face_clip": 0.9929099082946777,
+            "face_hist": 0.9958077836367702,
+            "face_ssim": 0.9979973799482796,
+            "upper_clip": 0.9892023801803589,
+            "upper_ssim": 0.9135568535956378
+          },
+          "quality": {
+            "safe_total": 4.319620190398758,
+            "garment_score": 1.2883004764377695,
+            "identity_score": 1.8418056334833226,
+            "preserve_ssim": 0.7387621583158889,
+            "full_ssim": 0.7355305358973944,
+            "skin_guard": 0.8976877864397071,
+            "print_detail_score": 0.7218485603986766,
+            "transfer_gain": 0.16430194670576959,
+            "upper_edit_ssim": 0.8820493376470647
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\5__05.png",
+          "metrics": {
+            "garment_clip": 0.41745859384536743,
+            "garment_hist": 0.6875971377427663,
+            "garment_skin": 0.30232510501414167,
+            "face_clip": 0.9617329239845276,
+            "face_hist": 0.878084284086384,
+            "face_ssim": 0.5928617162784372,
+            "upper_clip": 0.9699139595031738,
+            "upper_ssim": 0.39621528940836587
+          },
+          "quality": {
+            "safe_total": 3.5327501872500933,
+            "garment_score": 1.1500841178157963,
+            "identity_score": 1.439738398366254,
+            "preserve_ssim": 0.6733618167262667,
+            "full_ssim": 0.5017830193595462,
+            "skin_guard": 0.5397713747024788,
+            "print_detail_score": 0.5874906206793155,
+            "transfer_gain": 0.026085588083796463,
+            "upper_edit_ssim": 0.3689364522988411
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\5__05.png",
+          "metrics": {
+            "garment_clip": 0.44206804037094116,
+            "garment_hist": 0.6930235841663801,
+            "garment_skin": 0.31084996258044456,
+            "face_clip": 0.9760125279426575,
+            "face_hist": 0.8919700110790763,
+            "face_ssim": 0.9628493918712177,
+            "upper_clip": 0.9902775883674622,
+            "upper_ssim": 0.8836773965541395
+          },
+          "quality": {
+            "safe_total": 3.972027298039321,
+            "garment_score": 1.172290630666728,
+            "identity_score": 1.7517222956467557,
+            "preserve_ssim": 0.8008766465536538,
+            "full_ssim": 0.8302587659461833,
+            "skin_guard": 0.6304912194180489,
+            "print_detail_score": 0.5813976514799692,
+            "transfer_gain": 0.04829210093472813,
+            "upper_edit_ssim": 0.8636189388877049
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "6__06.png",
+      "pair_id": "6__06",
+      "chosen_model": "flux2_seed2",
+      "original_garment_score": 1.3249579348606941,
+      "base_quality": {
+        "safe_total": 4.167747450969095,
+        "garment_score": 1.456519899200833,
+        "identity_score": 1.6464696097476625,
+        "preserve_ssim": 0.48891817219701494,
+        "full_ssim": 0.5638217873891231,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.5285602154294311,
+        "transfer_gain": 0.1315619643401389,
+        "upper_edit_ssim": 0.8379509985381476
+      },
+      "candidate_scores": {
+        "v6_base": 4.167747450969095,
+        "leffa_crop": 3.7879905429532417,
+        "fashn_v15": 3.670044747178286,
+        "fashn_v15_t50": 3.6512752583081998,
+        "fashn_v15_s20": 3.628151938142522,
+        "flux2_seed1": 4.394768076454576,
+        "flux2_seed2": 4.525567404542877
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\6__06.png",
+          "metrics": {
+            "garment_clip": 0.4837875962257385,
+            "garment_hist": 0.7026332220259067,
+            "garment_skin": 0.653477755309387,
+            "face_clip": 0.9609164595603943,
+            "face_hist": 0.9520709410043513,
+            "face_ssim": 0.8141484317681155,
+            "upper_clip": 0.9161845445632935,
+            "upper_ssim": 0.8416624144926217
+          },
+          "quality": {
+            "safe_total": 4.167747450969095,
+            "garment_score": 1.456519899200833,
+            "identity_score": 1.6464696097476625,
+            "preserve_ssim": 0.48891817219701494,
+            "full_ssim": 0.5638217873891231,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5285602154294311,
+            "transfer_gain": 0.1315619643401389,
+            "upper_edit_ssim": 0.8379509985381476
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\6__06.png",
+          "metrics": {
+            "garment_clip": 0.48918333649635315,
+            "garment_hist": 0.7100067011755803,
+            "garment_skin": 0.4349074485249929,
+            "face_clip": 0.9776676297187805,
+            "face_hist": 0.9880922064878025,
+            "face_ssim": 0.6340066067039484,
+            "upper_clip": 0.9721596837043762,
+            "upper_ssim": 0.6858995385571645
+          },
+          "quality": {
+            "safe_total": 3.7879905429532417,
+            "garment_score": 1.3028612922854244,
+            "identity_score": 1.5383882245879597,
+            "preserve_ssim": 0.5860820126924291,
+            "full_ssim": 0.6016239490615972,
+            "skin_guard": 0.72738619756372,
+            "print_detail_score": 0.4958709369680668,
+            "transfer_gain": -0.022096642575269776,
+            "upper_edit_ssim": 0.7012161123111833
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\6__06.png",
+          "metrics": {
+            "garment_clip": 0.5519575476646423,
+            "garment_hist": 0.7204657772586468,
+            "garment_skin": 0.7862628530919592,
+            "face_clip": 0.6162706613540649,
+            "face_hist": 0.7199862667375537,
+            "face_ssim": 0.17864544968980955,
+            "upper_clip": 0.5894333124160767,
+            "upper_ssim": 0.2797921482661694
+          },
+          "quality": {
+            "safe_total": 3.670044747178286,
+            "garment_score": 1.602992513869338,
+            "identity_score": 0.8416766673469371,
+            "preserve_ssim": 0.4239728693514947,
+            "full_ssim": 0.2914958948392236,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7491602299848074,
+            "transfer_gain": 0.2780345790086438,
+            "upper_edit_ssim": 0.3151484744387833
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\6__06.png",
+          "metrics": {
+            "garment_clip": 0.5563182830810547,
+            "garment_hist": 0.74176694044335,
+            "garment_skin": 0.728512034709044,
+            "face_clip": 0.5751674175262451,
+            "face_hist": 0.7253129002440454,
+            "face_ssim": 0.1775551018162094,
+            "upper_clip": 0.5732098817825317,
+            "upper_ssim": 0.3093888912484359
+          },
+          "quality": {
+            "safe_total": 3.6512752583081998,
+            "garment_score": 1.5848549737518898,
+            "identity_score": 0.8281583782015725,
+            "preserve_ssim": 0.4775649712939549,
+            "full_ssim": 0.3342321154933869,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7424092819751116,
+            "transfer_gain": 0.25989703889119564,
+            "upper_edit_ssim": 0.3494714631406486
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\6__06.png",
+          "metrics": {
+            "garment_clip": 0.7164707779884338,
+            "garment_hist": 0.6232934597727292,
+            "garment_skin": 0.9732244249539788,
+            "face_clip": 0.5331704616546631,
+            "face_hist": 0.680639742762611,
+            "face_ssim": 0.22653125773226285,
+            "upper_clip": 0.5476316213607788,
+            "upper_ssim": 0.2512128146246391
+          },
+          "quality": {
+            "safe_total": 3.628151938142522,
+            "garment_score": 1.7021294356608598,
+            "identity_score": 0.8250543274738011,
+            "preserve_ssim": 0.17507408099246477,
+            "full_ssim": 0.1538446812667295,
+            "skin_guard": 0.9853404804475933,
+            "print_detail_score": 0.5631919609597968,
+            "transfer_gain": 0.3771715008001657,
+            "upper_edit_ssim": 0.2579872135106073
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "preservation_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\6__06.png",
+          "metrics": {
+            "garment_clip": 0.4804352819919586,
+            "garment_hist": 0.6773388410391932,
+            "garment_skin": 0.6544807908076364,
+            "face_clip": 0.9804173111915588,
+            "face_hist": 0.9247868270260767,
+            "face_ssim": 0.8705369453715107,
+            "upper_clip": 0.975855827331543,
+            "upper_ssim": 0.7561411178886762
+          },
+          "quality": {
+            "safe_total": 4.394768076454576,
+            "garment_score": 1.4281074310456232,
+            "identity_score": 1.6943586699853272,
+            "preserve_ssim": 0.7674552844918551,
+            "full_ssim": 0.7279285179060598,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7846100526289761,
+            "transfer_gain": 0.10314949618492908,
+            "upper_edit_ssim": 0.7511624901339019
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\6__06.png",
+          "metrics": {
+            "garment_clip": 0.4707629978656769,
+            "garment_hist": 0.7135432512427536,
+            "garment_skin": 0.6315009023821866,
+            "face_clip": 0.986617922782898,
+            "face_hist": 0.9563868731251567,
+            "face_ssim": 0.9000026068314946,
+            "upper_clip": 0.9793527126312256,
+            "upper_ssim": 0.8561628227221062
+          },
+          "quality": {
+            "safe_total": 4.525567404542877,
+            "garment_score": 1.4468284522999397,
+            "identity_score": 1.7378707850451462,
+            "preserve_ssim": 0.8409024836585528,
+            "full_ssim": 0.7956175330882448,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8400615584797917,
+            "transfer_gain": 0.1218705174392456,
+            "upper_edit_ssim": 0.8477915049208139
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        }
+      }
+    },
+    {
+      "output_name": "7__07.png",
+      "pair_id": "7__07",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.4494385308866584,
+      "base_quality": {
+        "safe_total": 4.719132679491329,
+        "garment_score": 1.7545841822638477,
+        "identity_score": 1.624377136432747,
+        "preserve_ssim": 0.5367766987442429,
+        "full_ssim": 0.4353546485031568,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.8454230200976978,
+        "transfer_gain": 0.3051456513771893,
+        "upper_edit_ssim": 0.49822446023321415
+      },
+      "candidate_scores": {
+        "v6_base": 4.719132679491329,
+        "leffa_crop": 3.9432175034273893,
+        "fashn_v15": 4.632838132162601,
+        "fashn_v15_t50": 4.637894905346573,
+        "fashn_v15_s20": 4.657887220012666,
+        "flux2_seed1": 4.361317139463408,
+        "flux2_seed2": 4.096821044753802
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\7__07.png",
+          "metrics": {
+            "garment_clip": 0.7198573350906372,
+            "garment_hist": 0.8344398058523977,
+            "garment_skin": 0.7316766157199405,
+            "face_clip": 0.8481788635253906,
+            "face_hist": 0.9538465818472659,
+            "face_ssim": 0.8748466752030978,
+            "upper_clip": 0.7271525859832764,
+            "upper_ssim": 0.5746000653947131
+          },
+          "quality": {
+            "safe_total": 4.719132679491329,
+            "garment_score": 1.7545841822638477,
+            "identity_score": 1.624377136432747,
+            "preserve_ssim": 0.5367766987442429,
+            "full_ssim": 0.4353546485031568,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8454230200976978,
+            "transfer_gain": 0.3051456513771893,
+            "upper_edit_ssim": 0.49822446023321415
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\7__07.png",
+          "metrics": {
+            "garment_clip": 0.6937315464019775,
+            "garment_hist": 0.6245399940663352,
+            "garment_skin": 0.6349211456633806,
+            "face_clip": 0.8012441396713257,
+            "face_hist": 0.9132864685107299,
+            "face_ssim": 0.6030450769239546,
+            "upper_clip": 0.6789798140525818,
+            "upper_ssim": 0.3737722652127638
+          },
+          "quality": {
+            "safe_total": 3.9432175034273893,
+            "garment_score": 1.4406774712812953,
+            "identity_score": 1.3609128239319792,
+            "preserve_ssim": 0.4948383304592401,
+            "full_ssim": 0.3505799963563758,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8961343345835306,
+            "transfer_gain": -0.008761059605363108,
+            "upper_edit_ssim": 0.33206549155717663
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\7__07.png",
+          "metrics": {
+            "garment_clip": 0.7539501786231995,
+            "garment_hist": 0.7976095237005341,
+            "garment_skin": 0.7072585151475022,
+            "face_clip": 0.845717191696167,
+            "face_hist": 0.9520189900072514,
+            "face_ssim": 0.8990406389444042,
+            "upper_clip": 0.72689288854599,
+            "upper_ssim": 0.5844540576110562
+          },
+          "quality": {
+            "safe_total": 4.632838132162601,
+            "garment_score": 1.7093944338804938,
+            "identity_score": 1.64193669087756,
+            "preserve_ssim": 0.5457763105197725,
+            "full_ssim": 0.43605909019789096,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7609561334336303,
+            "transfer_gain": 0.2599559029938354,
+            "upper_edit_ssim": 0.5063622944361994
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\7__07.png",
+          "metrics": {
+            "garment_clip": 0.7488454580307007,
+            "garment_hist": 0.7959009921152985,
+            "garment_skin": 0.7038709076766707,
+            "face_clip": 0.8503450155258179,
+            "face_hist": 0.9518103454605137,
+            "face_ssim": 0.8995786550135786,
+            "upper_clip": 0.7314779758453369,
+            "upper_ssim": 0.584791962052036
+          },
+          "quality": {
+            "safe_total": 4.637894905346573,
+            "garment_score": 1.7029324552966116,
+            "identity_score": 1.6445577138409584,
+            "preserve_ssim": 0.5479310197759537,
+            "full_ssim": 0.4363389850781451,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7934129622337476,
+            "transfer_gain": 0.2534939244099532,
+            "upper_edit_ssim": 0.5065710476971553
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "print_detail_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\7__07.png",
+          "metrics": {
+            "garment_clip": 0.6866694092750549,
+            "garment_hist": 0.824634669165815,
+            "garment_skin": 0.7091475592053227,
+            "face_clip": 0.8520628809928894,
+            "face_hist": 0.95163650993533,
+            "face_ssim": 0.8931987690605938,
+            "upper_clip": 0.6950170397758484,
+            "upper_ssim": 0.5723104704939035
+          },
+          "quality": {
+            "safe_total": 4.657887220012666,
+            "garment_score": 1.7136265691964105,
+            "identity_score": 1.632581367965943,
+            "preserve_ssim": 0.5578646987277588,
+            "full_ssim": 0.43747805369208986,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8187140030187351,
+            "transfer_gain": 0.2641880383097521,
+            "upper_edit_ssim": 0.49376098661231843
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\7__07.png",
+          "metrics": {
+            "garment_clip": 0.7097253799438477,
+            "garment_hist": 0.6106414862586825,
+            "garment_skin": 0.736621184847334,
+            "face_clip": 0.8460242748260498,
+            "face_hist": 0.9128195062544221,
+            "face_ssim": 0.8630407489133421,
+            "upper_clip": 0.7777408361434937,
+            "upper_ssim": 0.5878606104812972
+          },
+          "quality": {
+            "safe_total": 4.361317139463408,
+            "garment_score": 1.5080616754975904,
+            "identity_score": 1.6018387772471196,
+            "preserve_ssim": 0.6237817605619721,
+            "full_ssim": 0.4882113381142965,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.9222998882090684,
+            "transfer_gain": 0.05862314461093199,
+            "upper_edit_ssim": 0.5396145544930167
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\7__07.png",
+          "metrics": {
+            "garment_clip": 0.7115544080734253,
+            "garment_hist": 0.609228293536189,
+            "garment_skin": 0.7304091370573139,
+            "face_clip": 0.8436750769615173,
+            "face_hist": 0.8597067305934173,
+            "face_ssim": 0.6418181657637929,
+            "upper_clip": 0.73520427942276,
+            "upper_ssim": 0.45411342120295617
+          },
+          "quality": {
+            "safe_total": 4.096821044753802,
+            "garment_score": 1.5025797389121633,
+            "identity_score": 1.3864366134104211,
+            "preserve_ssim": 0.5651118169761108,
+            "full_ssim": 0.4328419524840345,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.8678089935016694,
+            "transfer_gain": 0.05314120802550493,
+            "upper_edit_ssim": 0.4211910618740556
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "8__08.png",
+      "pair_id": "8__08",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.3868837340142113,
+      "base_quality": {
+        "safe_total": 4.39534319769383,
+        "garment_score": 1.545489225961885,
+        "identity_score": 1.6610669692654079,
+        "preserve_ssim": 0.6635959702224556,
+        "full_ssim": 0.6437842917959209,
+        "skin_guard": 1.0,
+        "print_detail_score": 0.5526030469870081,
+        "transfer_gain": 0.15860549194767382,
+        "upper_edit_ssim": 0.8056787919656612
+      },
+      "candidate_scores": {
+        "v6_base": 4.39534319769383,
+        "leffa_crop": 4.013409335551077,
+        "fashn_v15": 4.243046198674012,
+        "fashn_v15_t50": 4.273257506222886,
+        "fashn_v15_s20": 4.285994056321787,
+        "flux2_seed1": 4.207467207576304,
+        "flux2_seed2": 4.06957727196008
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\8__08.png",
+          "metrics": {
+            "garment_clip": 0.47057080268859863,
+            "garment_hist": 0.6974634056213701,
+            "garment_skin": 0.7867348782705844,
+            "face_clip": 0.9860720038414001,
+            "face_hist": 0.9515395452220804,
+            "face_ssim": 0.8160660392290483,
+            "upper_clip": 0.9452289342880249,
+            "upper_ssim": 0.8533808148047339
+          },
+          "quality": {
+            "safe_total": 4.39534319769383,
+            "garment_score": 1.545489225961885,
+            "identity_score": 1.6610669692654079,
+            "preserve_ssim": 0.6635959702224556,
+            "full_ssim": 0.6437842917959209,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.5526030469870081,
+            "transfer_gain": 0.15860549194767382,
+            "upper_edit_ssim": 0.8056787919656612
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\8__08.png",
+          "metrics": {
+            "garment_clip": 0.44410860538482666,
+            "garment_hist": 0.6858336501036091,
+            "garment_skin": 0.6681957030055136,
+            "face_clip": 0.9802649617195129,
+            "face_hist": 0.9775777095227398,
+            "face_ssim": 0.5557086350740504,
+            "upper_clip": 0.9319965243339539,
+            "upper_ssim": 0.6061065107274187
+          },
+          "quality": {
+            "safe_total": 4.013409335551077,
+            "garment_score": 1.433207234522036,
+            "identity_score": 1.462713441679392,
+            "preserve_ssim": 0.5957925381009634,
+            "full_ssim": 0.5282695759936538,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6387883461569627,
+            "transfer_gain": 0.04632350050782463,
+            "upper_edit_ssim": 0.5959269751681505
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\8__08.png",
+          "metrics": {
+            "garment_clip": 0.44490814208984375,
+            "garment_hist": 0.6432808589276152,
+            "garment_skin": 0.7097152556867227,
+            "face_clip": 0.9910740256309509,
+            "face_hist": 0.9397185438893054,
+            "face_ssim": 0.8242214573636867,
+            "upper_clip": 0.9393472671508789,
+            "upper_ssim": 0.8160575613062299
+          },
+          "quality": {
+            "safe_total": 4.243046198674012,
+            "garment_score": 1.4178586434213565,
+            "identity_score": 1.6614140261495285,
+            "preserve_ssim": 0.7037031355635344,
+            "full_ssim": 0.6460434274880359,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6622077725466248,
+            "transfer_gain": 0.0309749094071452,
+            "upper_edit_ssim": 0.7525643958457083
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\8__08.png",
+          "metrics": {
+            "garment_clip": 0.47585803270339966,
+            "garment_hist": 0.655682522127198,
+            "garment_skin": 0.694916403309637,
+            "face_clip": 0.9918749928474426,
+            "face_hist": 0.9365588826757129,
+            "face_ssim": 0.8280576674678592,
+            "upper_clip": 0.9461545944213867,
+            "upper_ssim": 0.8212387064202261
+          },
+          "quality": {
+            "safe_total": 4.273257506222886,
+            "garment_score": 1.4327812899035055,
+            "identity_score": 1.6643469361844399,
+            "preserve_ssim": 0.6940798358041772,
+            "full_ssim": 0.6427502850920613,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6807529654714202,
+            "transfer_gain": 0.04589755588929423,
+            "upper_edit_ssim": 0.7628759659961325
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\8__08.png",
+          "metrics": {
+            "garment_clip": 0.4839667081832886,
+            "garment_hist": 0.6386846862703585,
+            "garment_skin": 0.7027921785275484,
+            "face_clip": 0.9937410950660706,
+            "face_hist": 0.9401730328070561,
+            "face_ssim": 0.8362950858606424,
+            "upper_clip": 0.9371030330657959,
+            "upper_ssim": 0.8724377798624827
+          },
+          "quality": {
+            "safe_total": 4.285994056321787,
+            "garment_score": 1.4232339720663711,
+            "identity_score": 1.6716741718653751,
+            "preserve_ssim": 0.7151300115873069,
+            "full_ssim": 0.6806492977648982,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.7032813833642938,
+            "transfer_gain": 0.03635023805215987,
+            "upper_edit_ssim": 0.8133493082398586
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\8__08.png",
+          "metrics": {
+            "garment_clip": 0.4323953688144684,
+            "garment_hist": 0.6094418168719852,
+            "garment_skin": 0.6956582408728619,
+            "face_clip": 0.981356143951416,
+            "face_hist": 0.9589140635779632,
+            "face_ssim": 0.7165695922316114,
+            "upper_clip": 0.9876275658607483,
+            "upper_ssim": 0.9110805439701118
+          },
+          "quality": {
+            "safe_total": 4.207467207576304,
+            "garment_score": 1.3650878267396176,
+            "identity_score": 1.5925907651107434,
+            "preserve_ssim": 0.9458663404690323,
+            "full_ssim": 0.9524908927485061,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6180919215480734,
+            "transfer_gain": -0.021795907274593684,
+            "upper_edit_ssim": 0.9160677557133818
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "insufficient_visible_edit"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\8__08.png",
+          "metrics": {
+            "garment_clip": 0.4369581639766693,
+            "garment_hist": 0.6115555817724694,
+            "garment_skin": 0.6750480138189233,
+            "face_clip": 0.9818363189697266,
+            "face_hist": 0.9408655825617441,
+            "face_ssim": 0.66115629677644,
+            "upper_clip": 0.9788730144500732,
+            "upper_ssim": 0.6700930623452348
+          },
+          "quality": {
+            "safe_total": 4.06957727196008,
+            "garment_score": 1.3537804159045765,
+            "identity_score": 1.5367266064110439,
+            "preserve_ssim": 0.8397236043573435,
+            "full_ssim": 0.786888259089545,
+            "skin_guard": 1.0,
+            "print_detail_score": 0.6080067992061267,
+            "transfer_gain": -0.03310331810963474,
+            "upper_edit_ssim": 0.6713427159778254
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop"
+          ]
+        }
+      }
+    },
+    {
+      "output_name": "9__09.png",
+      "pair_id": "9__09",
+      "chosen_model": "v6_base",
+      "original_garment_score": 1.504358575522342,
+      "base_quality": {
+        "safe_total": 4.516549777687899,
+        "garment_score": 1.5833854154443179,
+        "identity_score": 1.7801002368528316,
+        "preserve_ssim": 0.6004758070871329,
+        "full_ssim": 0.6422827527976329,
+        "skin_guard": 0.6046147896283158,
+        "print_detail_score": 0.7926497566609811,
+        "transfer_gain": 0.07902683992197579,
+        "upper_edit_ssim": 0.8393269328410978
+      },
+      "candidate_scores": {
+        "v6_base": 4.516549777687899,
+        "leffa_crop": 3.5146468202243173,
+        "fashn_v15": 4.4426112461689025,
+        "fashn_v15_t50": 4.472345410090182,
+        "fashn_v15_s20": 4.484072853310511,
+        "flux2_seed1": 4.180765796697658,
+        "flux2_seed2": 4.272771583467018
+      },
+      "candidates": {
+        "v6_base": {
+          "path": "D:\\project\\DL\\outputs\\bonus_multicandidate_v6_submission\\9__09.png",
+          "metrics": {
+            "garment_clip": 0.5209538340568542,
+            "garment_hist": 0.6560152505442405,
+            "garment_skin": 0.8711828082972156,
+            "face_clip": 0.9757574796676636,
+            "face_hist": 0.9656720362132353,
+            "face_ssim": 0.95404741094567,
+            "upper_clip": 0.9650772213935852,
+            "upper_ssim": 0.9223615398063585
+          },
+          "quality": {
+            "safe_total": 4.516549777687899,
+            "garment_score": 1.5833854154443179,
+            "identity_score": 1.7801002368528316,
+            "preserve_ssim": 0.6004758070871329,
+            "full_ssim": 0.6422827527976329,
+            "skin_guard": 0.6046147896283158,
+            "print_detail_score": 0.7926497566609811,
+            "transfer_gain": 0.07902683992197579,
+            "upper_edit_ssim": 0.8393269328410978
+          },
+          "accepted": true,
+          "rejection_reasons": []
+        },
+        "leffa_crop": {
+          "path": "D:\\project\\DL\\outputs\\leffa_crop_taskb\\9__09.png",
+          "metrics": {
+            "garment_clip": 0.4739035665988922,
+            "garment_hist": 0.5850125079618148,
+            "garment_skin": 0.6479668697562675,
+            "face_clip": 0.9511225819587708,
+            "face_hist": 0.9473844788170566,
+            "face_ssim": 0.39861673271256653,
+            "upper_clip": 0.9403731226921082,
+            "upper_ssim": 0.500153887474389
+          },
+          "quality": {
+            "safe_total": 3.5146468202243173,
+            "garment_score": 1.3190503377147538,
+            "identity_score": 1.3133662486454876,
+            "preserve_ssim": 0.4705185761272884,
+            "full_ssim": 0.4119100014520822,
+            "skin_guard": 0.3003030791675361,
+            "print_detail_score": 0.8403791625155461,
+            "transfer_gain": -0.18530823780758832,
+            "upper_edit_ssim": 0.4539258938575709
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "garment_drop",
+            "transfer_gain_drop",
+            "identity_drop",
+            "preservation_drop",
+            "skin_artifact_guard"
+          ]
+        },
+        "fashn_v15": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb\\9__09.png",
+          "metrics": {
+            "garment_clip": 0.4287484288215637,
+            "garment_hist": 0.6489614464909375,
+            "garment_skin": 0.9705024832102266,
+            "face_clip": 0.965585470199585,
+            "face_hist": 0.9459514428470006,
+            "face_ssim": 0.8255019957091243,
+            "upper_clip": 0.946106493473053,
+            "upper_ssim": 0.8951658460335171
+          },
+          "quality": {
+            "safe_total": 4.4426112461689025,
+            "garment_score": 1.6132338250763265,
+            "identity_score": 1.659571829887636,
+            "preserve_ssim": 0.5871887354867306,
+            "full_ssim": 0.6246664221540004,
+            "skin_guard": 0.6525264832194089,
+            "print_detail_score": 0.7641235166723038,
+            "transfer_gain": 0.10887524955398442,
+            "upper_edit_ssim": 0.8343087004627355
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15_t50": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_t50\\9__09.png",
+          "metrics": {
+            "garment_clip": 0.4246653616428375,
+            "garment_hist": 0.6407088402610246,
+            "garment_skin": 0.9852393896421866,
+            "face_clip": 0.9706778526306152,
+            "face_hist": 0.9555740763750614,
+            "face_ssim": 0.8456870167103006,
+            "upper_clip": 0.9494238495826721,
+            "upper_ssim": 0.8963038523943748
+          },
+          "quality": {
+            "safe_total": 4.472345410090182,
+            "garment_score": 1.6135754111759022,
+            "identity_score": 1.6832034810802432,
+            "preserve_ssim": 0.5904660689846896,
+            "full_ssim": 0.6271511638710748,
+            "skin_guard": 0.641224963702214,
+            "print_detail_score": 0.7835226738360128,
+            "transfer_gain": 0.10921683565356011,
+            "upper_edit_ssim": 0.8349264958040321
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        },
+        "fashn_v15_s20": {
+          "path": "D:\\project\\DL\\outputs\\fashn_vton15_taskb_s20\\9__09.png",
+          "metrics": {
+            "garment_clip": 0.4356209337711334,
+            "garment_hist": 0.6445639951549044,
+            "garment_skin": 0.9923606178916228,
+            "face_clip": 0.972257673740387,
+            "face_hist": 0.9543137169275997,
+            "face_ssim": 0.8299462199949625,
+            "upper_clip": 0.9519803524017334,
+            "upper_ssim": 0.9069368410323269
+          },
+          "quality": {
+            "safe_total": 4.484072853310511,
+            "garment_score": 1.6275392315975652,
+            "identity_score": 1.6709028929086127,
+            "preserve_ssim": 0.5912319981240579,
+            "full_ssim": 0.6319176973484322,
+            "skin_guard": 0.66253948234601,
+            "print_detail_score": 0.7709738287987613,
+            "transfer_gain": 0.1231806560752231,
+            "upper_edit_ssim": 0.848199006788285
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop"
+          ]
+        },
+        "flux2_seed1": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full\\9__09.png",
+          "metrics": {
+            "garment_clip": 0.4091489315032959,
+            "garment_hist": 0.6404207186175903,
+            "garment_skin": 0.9652101372720687,
+            "face_clip": 0.9540237188339233,
+            "face_hist": 0.9579962837076528,
+            "face_ssim": 0.5524372813378463,
+            "upper_clip": 0.9315519332885742,
+            "upper_ssim": 0.6119671715485494
+          },
+          "quality": {
+            "safe_total": 4.180765796697658,
+            "garment_score": 1.5920299660347195,
+            "identity_score": 1.441365283417378,
+            "preserve_ssim": 0.5981372900392053,
+            "full_ssim": 0.5623485859164379,
+            "skin_guard": 0.6192788505214565,
+            "print_detail_score": 0.7382955749914082,
+            "transfer_gain": 0.08767139051237738,
+            "upper_edit_ssim": 0.5731972535585013
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "print_detail_drop"
+          ]
+        },
+        "flux2_seed2": {
+          "path": "D:\\project\\DL\\outputs\\flux2_klein_tryon_taskb_full_seed2\\9__09.png",
+          "metrics": {
+            "garment_clip": 0.40942949056625366,
+            "garment_hist": 0.652071142466864,
+            "garment_skin": 0.8621670660361649,
+            "face_clip": 0.9755908846855164,
+            "face_hist": 0.9288013334592656,
+            "face_ssim": 0.8386920423055189,
+            "upper_clip": 0.9561703205108643,
+            "upper_ssim": 0.8361073695319963
+          },
+          "quality": {
+            "safe_total": 4.272771583467018,
+            "garment_score": 1.5276753524671758,
+            "identity_score": 1.665705696754839,
+            "preserve_ssim": 0.6051044286758064,
+            "full_ssim": 0.6430356016571205,
+            "skin_guard": 0.43361769515400855,
+            "print_detail_score": 0.7639019966103218,
+            "transfer_gain": 0.023316776944833695,
+            "upper_edit_ssim": 0.7963622047973551
+          },
+          "accepted": false,
+          "rejection_reasons": [
+            "insufficient_total_margin",
+            "identity_drop",
+            "skin_artifact_guard"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,23 +1,20 @@
-# V17 Safe Release
+# V17 Safe
 
-This folder contains the recommended Project 2 Task 2 bonus submission result.
+This folder contains the recommended final virtual try-on result.
 
 ## Contents
 
-- `submission/`: final 16 VTO output images and `_v17_industrial_report.json`.
-- `compare_vs_v16.png`: side-by-side comparison against the previous V16 baseline.
-- `candidate_sheet.png`: candidate-selection overview.
-- `evaluation/`: fast proxy evaluation comparing V16 and V17 Safe.
+- `submission/`: final V17 output images and `_v17_industrial_report.json`.
+- `compare_vs_v16.png`: V16 vs V17 side-by-side comparison.
+- `candidate_sheet.png`: overview of candidate choices used by the selector.
+- `evaluation/`: metric report comparing V16 Baseline and V17 Safe.
 
-## Quick View
+## Recommended Use
 
-Open:
+Use `submission/` as the final result folder.
 
-- `compare_vs_v16.png`
-- `candidate_sheet.png`
+For reproduction details, see:
 
-## Reproduce
-
-See `../../docs/v17_reproduction.md` for commands and caveats.
-
-V17 Safe is a deterministic selector over pre-generated candidate pools. The final images are included here so readers can inspect the exact submitted outputs even if they do not have the large intermediate model-output folders.
+```text
+../../docs/v17_reproduction.md
+```
